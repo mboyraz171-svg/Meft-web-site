@@ -1,0 +1,45 @@
+<%- include('partials/_header') %>
+<body>
+  <!-- header-start -->
+  <%- include('partials/_menu', { link, lang }) %>
+  <!-- header-end -->
+
+  <div class="breadcrumb-area bg-default has-details has-blog-details"
+       data-background="/assets/img/foto/policy.png">
+    <div class="container fx-container-1">
+      <div class="breadcrumb-wrap">
+        <div class="breadcrumb-content">
+          <h1 class="breadcrumb-title fx-heading-1 text-uppercase" data-txaa-split-text-1>
+            <%= __('human.title') %>
+          </h1>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fx-blog-details-area pt-120 pb-120">
+    <div class="container fx-container-1">
+      <div class="fx-blog-details-content">
+        <span class="fx-about-1-line mb-60 txaascale0 fx-cube-1"></span>
+
+        <p><%= __('human.p1') %></p>
+        <p><%= __('human.p2') %></p>
+
+        <ul>
+          <% (__('human.list') || []).forEach(function(item){ %>
+            <li><%= item %></li>
+          <% }) %>
+        </ul>
+
+        <p><%= __('human.p3') %></p>
+
+        <div class="fx-blog-details-content-img fix img-cover">
+          <img src="/assets/img/foto/policy2.png" alt="human rights policy">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fx-gap-12"></div>
+  <%- include('partials/_footer') %>
+</body>

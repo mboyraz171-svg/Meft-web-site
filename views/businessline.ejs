@@ -1,0 +1,86 @@
+<%- include("partials/_header") %>
+
+<body>
+  <!-- header-start -->
+  <%- include("partials/_menu") %>
+  <!-- header-end -->
+
+  <!-- projects-details-start -->
+<div class="fx-projects-details-area pb-120">
+  <div class="container fx-container-1">
+    <div class="fx-projects-details-content">
+
+      <!-- ABOUT / WE ARE MEFT Construction and Industry -->
+      <h3><%= __('projects.about.title') %></h3>
+      <% if (__('projects.about.p1')) { %><p><%- __('projects.about.p1') %></p><% } %>
+      <% if (__('projects.about.p2')) { %><p><%- __('projects.about.p2') %></p><% } %>
+      <% if (__('projects.about.p3')) { %><p><%- __('projects.about.p3') %></p><% } %>
+      <% if (__('projects.about.p4')) { %><p><%- __('projects.about.p4') %></p><% } %>
+
+      <div class="h-gap-32"></div>
+
+
+      <!-- MVV BLOĞU (yeni metinlerle) -->
+      <section class="fx-mvv-area" style="background:#0f3a68;color:#fff;padding:60px 20px;margin-top:40px;">
+        <div class="container" style="max-width:900px;margin:0 auto;">
+          <h2 class="fx-heading-1" style="text-align:center;margin-bottom:18px;color:#fff;">
+            <%= __('projects.intro.mvv.mission.title') %>
+          </h2>
+          <p style="text-align:center;max-width:800px;margin:0 auto 40px;font-size:18px;line-height:1.7;color:#fff;">
+            <%- __('projects.intro.mvv.mission.text') %>
+          </p>
+
+          <h2 class="fx-heading-1" style="text-align:center;margin-bottom:18px;color:#fff;">
+            <%= __('projects.intro.mvv.vision.title') %>
+          </h2>
+          <p style="text-align:center;max-width:800px;margin:0 auto 40px;font-size:18px;line-height:1.7;color:#fff;">
+            <%- __('projects.intro.mvv.vision.text') %>
+          </p>
+
+          <h2 class="fx-heading-1" style="text-align:center;margin-bottom:22px;color:#fff;">
+            <%= __('projects.intro.mvv.values.title') %>
+          </h2>
+          <ul style="list-style:none;padding:0;margin:0 auto;max-width:820px;display:grid;gap:10px;">
+            <% ((__('projects.intro.mvv.values.items')) || []).forEach(function(item){ %>
+              <li style="text-align:center;font-size:18px;line-height:1.7;color:#fff;">
+                <%- item %>
+              </li>
+            <% }) %>
+          </ul>
+        </div>
+      </section>
+
+      <div class="h-gap-32"></div>
+
+      <!-- GALLERY -->
+      <h3><%= __('projects.gallery') %></h3>
+      <div class="fx-projects-details-gallery">
+        <div class="glry-row">
+          <div class="fx-projects-details-gallery-img fix img-cover">
+            <img src="assets/img/foto/haydarpasa/foto3.jpeg" alt="" />
+          </div>
+          <div class="fx-projects-details-gallery-img fix img-cover">
+            <img src="assets/img/foto/haydarpasa/DFSAF.jpeg" alt="" />
+          </div>
+        </div>
+        <div class="glry-row-2">
+          <div class="fx-projects-details-gallery-img fix img-cover">
+            <img src="assets/img/foto/piping/foto4.jpg" alt="" />
+          </div>
+          <div class="fx-projects-details-gallery-img fix img-cover">
+            <img src="assets/img/foto/piping/foto6.jpg" alt="" />
+          </div>
+          <div class="fx-projects-details-gallery-img fix img-cover">
+            <img src="assets/img/foto/piping/foto2.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+  <!-- projects-details-end -->
+
+  <%- include("partials/_footer") %>
+</body>

@@ -1,0 +1,58 @@
+<%- include('partials/_header') %>
+<body>
+  <!-- header-start -->
+  <%- include('partials/_menu', { link, lang }) %>
+  <!-- header-end -->
+
+  <div class="breadcrumb-area bg-default has-details has-blog-details"
+       data-background="/assets/img/foto/policy.png">
+    <div class="container fx-container-1">
+      <div class="breadcrumb-wrap">
+        <div class="breadcrumb-content">
+          <h1 class="breadcrumb-title fx-heading-1 text-uppercase" data-txaa-split-text-1>
+            <%= __('qma.title') %>
+          </h1>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fx-blog-details-area pt-120 pb-120">
+    <div class="container fx-container-1">
+      <div class="fx-blog-details-content">
+        <span class="fx-about-1-line mb-60 txaascale0 fx-cube-1"></span>
+
+        <p><%= __('qma.p1') %></p>
+        <p><%= __('qma.p2') %></p>
+
+        <p><strong><%= __('qma.applied_with') %></strong></p>
+        <ul>
+          <% (__('qma.applied_list') || []).forEach(function(item){ %>
+            <li><%= item %></li>
+          <% }) %>
+        </ul>
+
+        <p><%= __('qma.p3') %></p>
+        <p><%= __('qma.p4') %></p>
+        <p><%= __('qma.p5') %></p>
+
+        <p><strong><%= __('qma.guiding_principles') %></strong></p>
+        <ul>
+          <% (__('qma.principles') || []).forEach(function(item){ %>
+            <li><%= item %></li>
+          <% }) %>
+        </ul>
+
+        <p><%= __('qma.p6') %></p>
+        <p><%= __('qma.p7') %></p>
+
+        <div class="fx-blog-details-content-img fix img-cover">
+          <img src="/assets/img/foto/policy2.png" alt="Quality Management Approach">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fx-gap-12"></div>
+  <%- include('partials/_footer') %>
+</body>

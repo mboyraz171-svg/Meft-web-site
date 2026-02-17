@@ -1,0 +1,533 @@
+{
+  "nav": {
+    "home": "Anasayfa",
+    "about": "Hakkında",
+    "photos": "Fotoğraflar",
+    "users": "Kullanıcılar",
+    "contact": "İletişim",
+    "project": "Projelerimiz",
+    "engineering": "Mühendislik",
+    "businessline": "Faaliyet Alanı",
+    "need_help": "Yardıma mı ihtiyacınız var? Bir uzmana danışın",    
+    "process_design": "Proses Tasarımı",
+    "mechanical_design": "Mekanik Tasarım"
+  },
+  "hero": {
+    "title": "Bugünü yenilikle dönüştürüyor,  geleceği inşa ediyoruz",
+    "discover": "Daha Fazla Keşfet",
+    "about-title": "MEFT İnşaat ve Endüstri: Endüstride Güven ve Başarının Adresi"
+  },
+  "serve": {
+    "industries": "hizmet verdiğimiz sektörler",
+    "ourServices": "Hizmetlerimiz"
+  },
+  "services": {
+    "engineering": "Mühendislik",
+    "pressurized": "Basınçlı Ekipmanlar",
+    "projectManagement": "Proje Yönetimi",
+    "siteFabrication": "Saha İmalatı",
+    "construction": "İnşaat",
+    "info": "Ne Yapıyoruz",
+    "weAre": "Faaliyet alanlarımız geniş bir yelpazeyi kapsar—büyük ölçekli inşaat projelerinden rafineri ve petrokimya tesislerine; uydu kentlerin geliştirilmesinden ileri düzey endüstriyel işleme tesislerine; boru hatları ve deniz yapılarından enerji santrallerine, elektrik ve iletişim altyapılarına kadar uzanır."
+  },
+  "about": {
+    "story": {
+      "whoWeAre": "Biz Kimiz",
+      "tagline": "10+ yıllık uzmanlıkla kapsamlı EPC çözümleri; kalite, güvenlik ve zamanında teslimat güvencesiyle.",
+      "p1": "MEFT İnşaat ve Endüstri, 10 yılı aşkın tecrübesiyle; inşaat, enerji, petrol, gaz ve kimya sektörlerindeki lider müşterilere kapsamlı mühendislik, tedarik, imalat ve montaj hizmetleri sunmaktadır.",
+      "p2": "Özellikle basınçlı kaplar, saha tankları, küresel tanklar ve basınçlı ekipmanlarda; detay mühendislikten devreye almaya kadar tüm aşamaları kapsayan uçtan uca çözümler sağlarız.",
+      "card1": {
+        "title": "Hizmet kapsamımız şunları içerir:",
+        "body": "Mühendislik: Çelik yapı, basınçlı kap,  saha tankları, küresel tanklar, borulama ve tesis mühendisliği <br/> Tedarik: Çelik yapı bileşenleri, basınçlı kap bileşenleri, mekanik ekipmanlar, borulama, vanalar ve taşıyıcı sistemler <br/> İmalat: Otomatik ve robotik kaynaklı imalat"
+      },
+      "card2": {
+        "title": "Hizmet kapsamımız şunları içerir:",
+        "body": "Talaşlı imalat <br/> Modülerleştirme <br/> Montaj ve Kurulum Hizmetleri <br/> Güçlü teknik uzmanlık ve müşteri odaklı yaklaşımıyla MEFT, her projede kaliteyi, güvenliği ve zamanında teslimatı önceliklendirir."
+      }
+    },
+  "presidents_message_desc": "MEFT olarak güven, dürüstlük ve iş etiği ilkeleriyle itibarımızı koruyup güçlendirmeye kararlıyız.",
+  "ethics_policy_desc": "MEFT, dürüstlük, adalet, saygı ve yasalara bağlılık ilkeleriyle etik kültürünü koruyup sürdürülebilir değer yaratmayı taahhüt eder.",
+  "human_rights_policy_desc": "MEFT, tüm faaliyetlerinde insan haklarına saygıyı temel sorumluluk kabul ederek adil, güvenli ve sürdürülebilir bir çalışma ortamı yaratmayı taahhüt eder.",
+  "hse_policy_desc": "MEFT, sağlıklı ve güvenli bir iş ortamı sağlayarak çevreyi korumayı ve riskleri en aza indirerek sürdürülebilir büyümeyi taahhüt eder.",
+  "quality_policy_desc": "MEFT, müşteri beklentilerini aşmayı hedefleyerek kaliteyi ödünsüz sürdürür ve tüm süreçlerini sürekli iyileştirmeyi taahhüt eder.",
+  "quality_mgmt_desc": "MEFT, ISO 9001 sürecine dayalı kalite yönetim yaklaşımıyla müşteri memnuniyetini, şeffaflığı ve sürekli gelişimi esas alır."
+  },
+  "sections": {
+    "boardOfDirectors": "Yönetim Kurulu"
+  },
+  "roles": {
+    "coFounder": "Kurucu Ortak"
+  },
+
+    "projects": {
+    "title": "MEFT İnşaat ve Endüstri: Komple Endüstriyel Çözümler",
+
+    "about": {
+      "title": "Biz MEFT’iz",
+      "p1": "MEFT Engineering & Contracting, güçlü mühendislik birikimini, karmaşık endüstriyel projelerde edindiği onlarca yıllık tecrübe ile birleştiren, dinamik ve güvenilir bir uluslararası oyuncudur. Hikâyemiz, mühendislikte mükemmeliyet ve yenilik tutkusuna dayanır; gerçekleştirdiğimiz her yeni projeyle daha da büyümektedir.",
+      "p2": "Basınçlı kaplardan petrokimya tesislerine, depolama tanklarından anahtar teslim proses tesislerine kadar geniş bir yelpazede, MEFT İnşaat ve Endüstri, tedarik, imalat ve taahhüt (EPC) hizmetlerinde güvenilir bir çözüm ortağıdır. Faaliyetlerimiz Türkiye’den Orta Doğu’ya, Avrupa’dan diğer coğrafyalara uzanır; itibarımız kalite, güvenlik ve dürüstlük üzerine inşa edilmiştir.",
+      "p3": "MEFT’i farklı kılan yalnızca teknik uzmanlığımız değil; aynı zamanda iş birliği, şeffaflık ve sorumluluk kültürümüzdür. Projelerimizi her zaman zamanında ve bütçesinde teslim ederken, insanları, toplumları ve çevreyi korumayı öncelik haline getiririz.",
+      "p4": "ISO 9001, ISO 14001, ISO 45001 ve ISO 27001 sertifikalarımızla; kalite, iş sağlığı ve güvenliği, çevresel sorumluluk ve bilgi güvenliği konularında en yüksek uluslararası standartları uygularız. Sürdürülebilir büyüme ve yenilik odaklı yaklaşımımızla, müşterilerimiz, çalışanlarımız ve tüm paydaşlarımız için daha iyi bir gelecek inşa ediyoruz."
+    },
+
+    "intro": {
+      "p1": "MEFT İnşaat ve Endüstri Makine Sanayi ve Ticaret A.Ş., mühendislik mükemmeliyetiyle sektörde öne çıkar. Tüm teknik aşamaları — konseptten devreye almaya — kendi bünyesinde yönetebilen nadir şirketlerden biri olarak, yalnızca bir üretici değil aynı zamanda tasarım ve mühendislik ortağı olarak da değer sunar.",
+      "p2": "Mühendislik departmanımız, uluslararası standartlara uygun güçlü bir altyapıyla çalışır ve ileri teknik çözümler sunar. Sağladığımız hizmetler:",
+      "list": {
+        "thermal": "Termal ve mekanik analizler",
+        "stress": "Gerilme ve mukavemet hesaplamaları",
+        "modeling": "3D modelleme ve detaylı tasarım",
+        "code": "Kod uyumlu mühendislik (ASME, EN, API vb.)"
+      },
+      "mvv": {
+        "mission": {
+          "title": "MİSYONUMUZ",
+          "text": "Mühendislik uzmanlığını, yenilikçilik ve sorumlu iş anlayışı ile birleştirerek tüm paydaşlarımıza değer katmak. Karlılık, büyüme ve sürdürülebilirlik hedefleri doğrultusunda dünya standartlarında projeler teslim ederken, topluma, çevreye ve gelecek nesillere olumlu katkı sağlamak."
+        },
+        "vision": {
+          "title": "VİZYONUMUZ",
+          "text": "Faaliyet gösterdiğimiz her bölgede, yenilik, sürdürülebilirlik ve teknik mükemmeliyet ile öne çıkan, uluslararası ölçekte tanınan bir mühendislik ve taahhüt gücü olmak."
+        },
+        "values": {
+          "title": "DEĞERLERİMİZ",
+          "items": [
+            "Yenilik ve Öğrenme – Sürekli geliş, yeni fırsatları kucakla, yaratıcılıkla öne çık.",
+            "Uzmanlıkta Mükemmeliyet – En iyi bildiğimiz işi yap ve en yüksek standartlarda gerçekleştir.",
+            "Dürüstlük ve Güven – Şeffaf ol, sözünü tut, kalıcı ilişkiler kur.",
+            "İnsana Öncelik – Çalışanlarımızı ve iş ortaklarımızı koru, destekle ve güçlendir.",
+            "Sürdürülebilirlik – Doğaya saygı göster, kaynakları koru, her adımda güvenliği ön planda tut.",
+            "Çalışkanlık ve Alçakgönüllülük – Disiplinle çalış, amaca yönelik konuş, hırsın değerlerini gölgelemesine izin verme.",
+            "Bilgi ve Bilim – Mühendislik, teknoloji ve teknik bilgi her zaman yol göstericimiz olsun."
+          ]
+        }
+      }
+    },
+
+    "complexity": {
+      "title": "Karmaşıklığı Güvenilir Çözümlere Dönüştürüyoruz",
+      "p1": "Yüksek nitelikli ekibimiz ve gelişmiş araçlarımızla, karmaşık gereksinimleri pratik ve güvenli çözümlere dönüştürüyor; projenin her aşamasında teknik doğruluk ve maliyet etkinliği sağlıyoruz.",
+      "p2": "Ayrıca MEFT, olağanüstü mühendislik hassasiyeti, özel kaynak yöntemleri ve uzman düzeyde proje planlaması gerektiren küresel tank imalatı yapabilen Türkiye’deki sayılı firmalardan biridir."
+    },
+
+    "scope": {
+      "title": "Hizmet kapsamımız şunları içerir:",
+      "pressureVessels": { "title": "Basınçlı Kaplar:", "desc": "Yüksek basınç uygulamaları için standartlara uygun tasarım ve imalat" },
+      "sphericalTanks": { "title": "Küresel Tanklar:", "desc": "Özel uzmanlık gerektiren karmaşık mühendislik ve imalat" },
+      "fieldErected": { "title": "Sahada Kurulan Tanklar:", "desc": "Büyük kapasiteli depolama sistemlerinin yerinde montajı" },
+      "storageFacilities": { "title": "Depolama Tesisleri:", "desc": "Sıvı ve gazlar için endüstriyel depolama çözümleri" },
+      "mechanicalInstallation": { "title": "Mekanik Montaj:", "desc": "Özellikle rafineriler ve petrokimya tesislerinde borulama, ekipman montajı ve entegrasyon" },
+      "onSiteFabrication": { "title": "Sahada İmalat:", "desc": "Kaynak, montaj, test ve devreye alma işlemleri doğrudan proje sahasında" },
+      "turnkeyPlants": { "title": "Anahtar Teslim Endüstriyel Tesisler:", "desc": "Tasarım aşamasından devreye almaya kadar eksiksiz EPC (Mühendislik, Tedarik, İnşaat) çözümleri" }
+    },
+
+    "commitment": "MEFT İnşaat ve Endüstri, her projede kalite, güvenlik ve zamanında tamamlamayı taahhüt eder; hem yurt içi hem yurt dışı pazarlarda güvenilir bir ortak olma konumunu sürdürür.",
+    "gallery": "Galeri"
+  },
+"engineering": {
+    "our_engineering": "Bizim Mühendislik",
+    "our_approach": "Yaklaşımımız",
+    "trust_title": "MEFT: Güvenilir Endüstriyel Çözümler",
+    "description": "MEFT, basınçlı kaplar, küresel tanklar, ısı eşanjörleri, depolama tankları ve modüler skitler için detay mühendislikten devreye almaya kadar uçtan uca çözümler sunar. Tasarımlarımız, ASME, EN ve API standartlarına uygun şekilde optimize edilir ve müşterilerimizin güvenliği, verimliliği ve sürdürülebilirliği için geliştirilir.",
+    "service_areas": "Hizmet Alanlarımız",
+
+    "pressure_vessels": "Basınçlı Kaplar & Küresel Tanklar",
+    "heat_exchangers": "Isı Eşanjörleri (Mekanik & Termal Tasarım)",
+    "storage_tanks": "Depolama Tankları (API 650 / EN 14015)",
+    "modular_skid": "Modüler Skid & Piping Stress Analizleri",
+    "fea_cfd": "FEA ve CFD Çözümleri",
+    "fatigue": "Yorulma & Hasar Mekanizması Analizleri",
+
+    "software_used": "Kullandığımız Yazılımlar",
+    "software_desc": "MEFT mühendisleri, sektörün en gelişmiş ticari yazılımlarını kullanmaktadır:",
+
+    "engineering_management": "Mühendislik & Proje Yönetimi",
+    "engineering_management_desc": "MEFT İnşaat ve Endüstri ekibi, projelerin her aşamasında yer alır:",
+    "feasibility": "Fizibilite Çalışmaları",
+    "basic_detailed": "Temel & Detay Mühendislik",
+    "fab_drawings": "İmalat Çizimleri",
+    "install_comm": "Kurulum & Devreye Alma Desteği",
+
+    "installation": "Montaj",
+    "manufacturing": "İmalat",
+    "engineering_label": "Mühendislik",
+
+    "references": "Referanslar",
+    "references_desc": "MEFT, rafineri, petrokimya, enerji ve kimya tesisleri için global projelerde yer almaktadır.",
+    "ref_spherical": "Küresel Tanklar",
+    "ref_columns": "Kolonlar",
+    "ref_man": "MAN Ünitesi"
+  },
+
+   "contact": {
+    "heroTitle": "Güncellenen iletişim kanallarımızla bize kolayca ulaşın.",
+    "heroSubtitle": "Yeni iletişim kanallarımızla bize dilediğiniz an ulaşın; daha hızlı ve daha verimli bir deneyim yaşayın.",
+    "sectionKicker": "Bugün İletişime Geçin",
+    "sectionTitle": "Çözümlerimizin hedeflerinize ulaşmanıza nasıl yardımcı olacağını keşfedin",
+    "addressTitle": "Adres:",
+    "country": "Türkiye",
+    "getInTouch": "İletişime geçin:",
+    "form": {
+      "firstNameLabel": "Ad",
+      "firstNamePh": "Adınız",
+      "lastNameLabel": "Soyad",
+      "lastNamePh": "Soyadınız",
+      "phoneLabel": "Telefon",
+      "phonePh": "Telefon Numaranız",
+      "emailLabel": "E-posta",
+      "emailPh": "E-posta Adresiniz",
+      "messageLabel": "Mesaj",
+      "messagePh": "Mesajınızı buraya yazın...",
+      "submit": "şimdi gönder",
+      "sending": "Gönderiliyor...",
+      "sentOk": "Mesaj başarıyla gönderildi!",
+      "sentFail": "Gönderilemedi",
+      "netErr": "Ağ hatası:"
+    }
+  },
+
+"presidents": {
+    "title": "Başkanın Mesajı",
+    "salutation": "Değerli Çalışma Arkadaşlarım,",
+    "p1": "MEFT olarak; güvenilirliğimiz, profesyonelliğimiz ve gerek kendi içimizde gerekse iş ortaklarımızla kurduğumuz güçlü iletişim kültürümüzle tanınmaktan gurur duyuyoruz. Yıllar içerisinde artarak büyüyen bu itibar, mühendislik ve müteahhitlik sektöründe güvenin inşa edilmesinde ve sürdürülmesinde en değerli varlıklarımızdan biri olmuştur.",
+    "p2": "Bu kültür, MEFT’in ve bağlı tüm şirketlerimizin temelini oluşturmakta olup, müşterilerimiz ve iş ortaklarımız tarafından da takdir edilmekte ve saygıyla karşılanmaktadır.",
+    "p3": "Herkesin bildiği üzere, en güçlü ve saygın şirketlerin itibarı bile, uluslararası kabul görmüş iş etiği kurallarına aykırı davranan bir veya birkaç çalışanın ya da yöneticinin eylemleriyle kolayca zarar görebilir. Böyle bir durumda, tüm üyelerin yıllar boyu özveriyle inşa ettiği güven ve itibar, çok kısa sürede kaybolabilir.",
+    "p4": "Bu nedenle, itibarı korumak ve geliştirmek yalnızca yönetimimizin değil, hepimizin ortak sorumluluğudur. MEFT’in başarısı; tüm çalışanların uyum, dürüstlük ve güven ortamı içerisinde hareket etmesine bağlıdır. Bu değeri korumak, her birimizin doğru olanı yapması, bu varlığın kıymetinin farkında olması ve işimizi rehber ilkelerimiz doğrultusunda yürütmesiyle mümkündür.",
+    "p5": "Değerli çalışma arkadaşlarım, bu ilke ve kurallar işimizi yaparken hepimiz için yol gösterici çerçeveyi oluşturur. Sizleri, bu ilkeleri dikkatle okuyup anlamaya davet ediyorum. Ayrıca, zaman zaman düzenlenecek eğitimlere katılmanızı ve herhangi bir sorunuz olduğunda Uyum veya Hukuk Departmanımıza danışmanızı önemle rica ediyorum.",
+    "p6": "Eminim ki; göstereceğiniz özen, farkındalık ve kararlılıkla, MEFT sahip olduğu itibarı korumaya ve güçlendirmeye devam edecek, iş dünyasında kurduğumuz güveni daha da pekiştirecektir.",
+    "quote": "Şirketimizin bu konudaki duruşuna vereceğiniz destek, katkılarınız ve göstereceğiniz özen için şimdiden teşekkür ederim.",
+    "closing": "Saygılarımla,",
+    "signature_role": "YONETIM KURULU",
+    "company": "MEFT"
+  },
+
+"ethics": {
+    "title": "ETİK POLİTİKASI",
+    "subtitle": "Etik Politikası",
+    "p1": "MEFT, kurulduğu günden bu yana dürüst, çalışkan ve sorumluluk sahibi olmayı, temel insan haklarına ve evrensel ilkelere bağlı kalmayı hedeflemiş; bu ideali sevgi, saygı, sabır, hoşgörü, iş birliği, adalet ve yenilik anlayışıyla hayata geçirmiştir. Bu bağlamda etik kurallar, MEFT’in kurumsal kültürünün köşe taşlarından biri olarak kabul edilmektedir.",
+    "p2": "Şirketimizin üst yönetimi ve tüm çalışanları tarafından benimsenen; müşteri, çalışan, hissedar, tedarikçi, iş ortağı, rakip, çevre ve topluma karşı sorumluluk yaklaşımı; dürüstlük, ticari sırların ve kişisel bilgilerin gizliliği, çıkar çatışmasından kaçınma ve yasa ile yönetmeliklere tam uyum esasına dayanmaktadır. Bu çerçevede MEFT aşağıdaki ilkeleri benimsemektedir:",
+    "list": [
+      "Çalışanlarının işlerinde dürüst, adil ve güvenilir olmalarını, ahlaki değerlere saygı göstermelerini ve en yüksek davranış standartlarını uygulamalarını bekler.",
+      "Çalışan haklarına, özel hayata ve kişisel haklara saygı gösterir; ayrımcılığa izin vermez; farklı fikirlerin özgürce ifade edilebildiği, adil, yapıcı, yenilikçi ve güven ortamı yaratmayı amaçlar; tüm çalışanlarını bu amaca katkıda bulunmaya teşvik eder.",
+      "İşlerinde ekonomik, çevresel ve sosyal boyutları dikkate alarak uzun vadeli ve sürdürülebilir değer yaratmayı hedefler.",
+      "Faaliyet gösterdiği ülkelerin mevzuatına uyar, adil rekabet ortamını destekler ve rüşvet ile yolsuzluğa hiçbir koşulda tolerans göstermez.",
+      "Çıkar çatışmalarını önlemek amacıyla yazılı kurallar oluşturur, MEFT Grubu varlıklarının kullanımına ilişkin kuralları şeffaf biçimde duyurur.",
+      "Suçtan elde edilen gelirlerin aklanması ve terörizmin finansmanı ile mücadeleyi destekler; yasa ve yönetmelikleri ihlal eden eylemlere hiçbir koşulda izin vermez.",
+      "Etik konuların takibine ilişkin organizasyon, sorumluluklar, yürütme ve uygulama ilkelerini tanımlar; şirket içi incelemeleri tarafsızlık, gizlilik ve adalet ilkeleriyle yürütür; politika, prosedür, etik kurallar ve inceleme ilkelerini çalışanlarına duyurur.",
+      "Etik konularda rehberlik sağlamak, farkındalık oluşturmak ve pratik çözümler sunmak amacıyla MEFT İş Etiği Kuralları’nı çalışanlar, yöneticiler, grup şirketleri ve iş ortaklarıyla paylaşır."
+    ]
+  },
+
+"human": {
+    "title": "İNSAN HAKLARI POLİTİKASI",
+    "p1": "MEFT, faaliyet gösterdiği tüm coğrafyalarda sürdürülebilirlik ilkesine bağlı olarak hareket eder ve tüm paydaşlarının insan haklarına saygıyı temel bir sorumluluk olarak kabul eder. Uzun vadeli başarımızın, çalışanlarımızın, iş ortaklarımızın ve içinde bulunduğumuz toplumların refahı ile doğrudan bağlantılı olduğunun bilincindeyiz.",
+    "p2": "Bu taahhüdümüzü yerine getirmek amacıyla MEFT aşağıdaki ilkelere uymaktadır:",
+    "list": [
+      "Faaliyetlerinden doğabilecek potansiyel insan hakları risklerini belirler ve bunları en aza indirmek için proaktif önlemler alır.",
+      "Ayrımcılığa karşıdır; çocuk işçi veya zorla çalıştırma uygulamalarına yer vermez; çalışanların sendikalaşma ve toplu pazarlık haklarına saygı gösterir.",
+      "Türkiye’nin taraf olduğu uluslararası insan hakları ve sosyal adalet sözleşmelerine uyar.",
+      "Faaliyet gösterdiği ülkelerdeki yerel toplulukların haklarına saygı duyar.",
+      "Yasal olarak tanınan tüm haklara ve düzenlemelere eksiksiz uyar.",
+      "İnsan hakları ihlaline yol açabilecek hiçbir faaliyette bulunmaz; yönetim ve tüm çalışanların da bu ilkeye uygun hareket etmesini sağlar.",
+      "İşe alım, eğitim, kariyer planlama, ücret yönetimi ve iş yeri uygulamalarında adil davranır; cinsiyet, etnik köken, din, dil, ırk, milliyet, yaş, fiziksel durum, hamilelik, medeni hâl, cinsel yönelim, sendika üyeliği, siyasi görüş vb. nedenlerle ayrım yapmaz.",
+      "Çalışanların kanunen tanınan örgütlenme, toplanma, dernek kurma, toplu pazarlık ve ifade özgürlüğü haklarına saygı duyar.",
+      "Çalışanlara ve iş ortaklarına sağlıklı ve güvenli bir çalışma ortamı sunar; gerekli İSG (İş Sağlığı ve Güvenliği) önlemlerini alır, eğitim, farkındalık ve yetkinliği sağlar.",
+      "Her türlü istismar, tehdit ve tacizden uzak bir iş ortamı oluşturur; çalışanları misilleme korkusu olmadan konuşmaya ve bildirimde bulunmaya teşvik eder.",
+      "Faaliyet gösterdiği tüm ülkelerde ücret, çalışma saatleri ve fazla mesai konularında yürürlükteki yasalara tam olarak uyar."
+    ],
+    "p3": "MEFT için insan haklarına saygı, yalnızca yasal bir yükümlülük değil, aynı zamanda kurumsal kültürümüzün ve etik değerlerimizin ayrılmaz bir parçasıdır."
+  },
+
+   "hse": {
+    "title": "İŞ SAĞLIĞI, GÜVENLİĞİ VE ÇEVRE POLİTİKASI",
+    "p1": "MEFT’in vizyonu; paydaşlarının beklentileri doğrultusunda faaliyetlerini sürekli iyileştirmek ve yürütülen çalışmalar sırasında çalışanlara, üçüncü kişilere, mülklere ve çevreye gelebilecek zararları en aza indirmektir.",
+    "p2": "MEFT, sağlıklı ve güvenli bir iş ortamı sağlamayı, çevreyi korumayı ve aşağıdaki ilkelere uygun hareket etmeyi taahhüt etmektedir:",
+    "list": [
+      "Organizasyonun tüm seviyelerinde iş sağlığı, güvenliği ve çevreden (HSE) sorumlu olmak; ilgili mevzuat, standartlar ve müşteri şartlarına tam uyum sağlamak.",
+      "Çalışanların katılımını teşvik ederek onların katkı, yetkinlik, motivasyon ve sorumluluk bilincini artırmak; güvenli bir çalışma ortamını sürekli kılmak.",
+      "Tüm çalışanların, alt yüklenicilerin ve ziyaretçilerin uygunsuzluk, tehlikeli durum veya HSE ile ilgili her türlü konuyu serbestçe dile getirebildiği olumlu bir güvenlik kültürü oluşturmak.",
+      "Liderlik desteğiyle tüm çalışanları süreç yaklaşımına ve risk temelli düşünceye teşvik etmek.",
+      "İnsanları, varlıkları ve çevreyi etkileyebilecek risk ve fırsatları belirlemek; tehlikeleri ortadan kaldırmak ve riskleri azaltmak için gerekli önlemleri almak.",
+      "Çalışanların ilgili riskler konusunda bilinçli olmasını sağlamak; hem kendi sağlık ve güvenliklerini hem de çevresindekilerin güvenliğini koruyacak şekilde görevlerini yerine getirmelerini sağlamak.",
+      "Olası acil durum senaryolarını önceden belirlemek ve bunlara hazırlıklı olmak.",
+      "Kaza, yaralanma ve meslek hastalıklarının önlenmesi için gerekli tüm tedbirleri almak.",
+      "Tüm çalışanlara güvensiz çalışmayı durdurma yetkisi ve sorumluluğu vermek.",
+      "Çevreyi korumak amacıyla kirliliğin önlenmesini sağlamak, karbon ayak izini azaltmak, enerji ve doğal kaynakların korunması için sürdürülebilirlik odaklı uygulamalar yürütmek.",
+      "Paydaş beklentilerinin dikkate alınması için etkin bir şikâyet ve geri bildirim mekanizması uygulamak.",
+      "Yönetim sistemlerinin etkinliğini artırmak, sürekli izlemek ve iyileştirmek.",
+      "Tedarik edilen tüm malzeme ve ürünlerin yaşam döngüsü perspektifiyle satın alınması, kullanılması ve bertaraf edilmesini sağlamak; böylece çevresel etkileri en aza indirmek.",
+      "Atık oluşumunu azaltmak için azaltma, yeniden kullanım ve geri dönüşüm öncelikli olmak üzere gerekli önlemleri almak."
+    ],
+    "p3": "MEFT’de HSE, sadece bir sorumluluk değil, aynı zamanda sürdürülebilir büyümenin ve uzun vadeli başarının temel değerlerinden biridir."
+  },
+
+  "quality": {
+    "title": "KALİTE POLİTİKASI",
+    "p1": "MEFT olarak önceliğimiz, müşterilerimizin beklentilerini sürekli olarak karşılamak veya aşmak ve sunduğumuz ürün ve hizmetlerde kaliteyle ilgili tüm riskleri sorumlu bir şekilde yönetmektir.",
+    "p2": "Kaliteden asla ödün vermeme taahhüdümüzü şu şekilde ortaya koyuyoruz:",
+    "list_commit": [
+      "Liderlikten başlayarak organizasyonun tüm kademelerinde güçlü bir kalite yönetim kültürü oluşturmak,",
+      "Ürün ve hizmetlerin gerçekleştirilmesiyle ilgili riskleri belirlemek ve yönetmek,",
+      "Süreç yaklaşımını ve risk temelli düşünceyi teşvik etmek, kök neden analizleriyle desteklemek,",
+      "Deneyimlerden öğrenmek ve iyi uygulamaları hayata geçirerek performansı sürekli geliştirmek,",
+      "Müşteri ve paydaşların beklenti ve gerekliliklerini anlayarak, hem müşteri memnuniyetini artıran hem de yürürlükteki mevzuat ve standartlara uygun projeler teslim etmek,",
+      "Kalite Yönetim Sistemi (KYS) gereklerine uymak, iletişim ve şeffaflığı artırarak etkin uygulamayı sağlamak,",
+      "Tüm süreçlerin etkin ve verimli yürütülmesini temin etmek."
+    ],
+    "p3": "Bu taahhüdü yerine getirmek için MEFT olarak:",
+    "list_fulfill": [
+      "Kalite yönetim sistemimizi ve genel performansımızı sürekli iyileştirmeyi,",
+      "Paydaşların ihtiyaç ve beklentilerinin, iç ve dış hususların ve kalite hedeflerinin tüm çalışanlarca anlaşılmasını; eğitim, iletişim ve bilinçlendirme yoluyla katılımın teşvik edilmesini,",
+      "KYS’nin uygulanması, sürdürülmesi ve geliştirilmesi için yetkin kaynakların kullanılmasını,",
+      "Müşteri memnuniyetini sürekli kılmak için açık ve etkili iletişimin sürdürülmesini,",
+      "Bilgi paylaşımını destekleyerek iyi uygulamaların ve öğrenilen derslerin organizasyon genelinde yaygınlaştırılmasını,",
+      "Proje teslim süreçlerinde zaman ve maliyet etkinliğini artırmayı,",
+      "Tüm faaliyetlerde sistematik, risk temelli süreç yaklaşımını benimsemeyi taahhüt ederiz."
+    ],
+    "p4": "MEFT’de müşteri beklentilerini karşılamak, üst yönetimden başlayarak en alt kademedeki çalışanlara kadar tüm organizasyonun kurumsal sorumluluğudur. Liderlerimiz, MEFT’in kalite anlayışını güçlendirmek için ekipleri yönlendirir ve destekler. Her çalışan, kendi işiyle ilgili kalite risklerini tanımak ve bu riskleri azaltacak süreçlere katkıda bulunmakla sorumludur."
+  },
+
+"qma": {
+    "title": "KALİTE YÖNETİM ANLAYIŞI",
+    "p1": "MEFT, yıllar içerisinde inşa ettiği değerlerini koruyarak ve her yeni projeyle birlikte gelişimini sürdürerek farklı coğrafyalarda önemli başarılar elde etmiş büyük bir ailedir.",
+    "p2": "Kalite Yönetim Sistemi (KYS), ISO 9001 standardında tanımlanan “süreç yaklaşımı” prensibi esas alınarak kurulmuş ve uygulanmaktadır.",
+    "applied_with": "KYS şu esaslarla uygulanır:",
+    "applied_list": [
+      "Faaliyet gösterilen ülke ve bölgelerin yerel koşulları,",
+      "İlgili yasal ve mevzuat gereklilikleri,",
+      "İşveren ve proje özelindeki şartlar."
+    ],
+    "p3": "Her proje için mevcut koşullara göre uyarlanır ve sürekli olarak geliştirilir.",
+    "p4": "Tüm MEFT çalışanları, KYS’nin uygulanmasından sorumludur. Bu bilinci güçlendirmek amacıyla düzenli olarak Kalite Farkındalık Eğitimleri verilmekte, tüm çalışanların kalite anlayışımıza uyum sağlaması desteklenmektedir.",
+    "p5": "MEFT, KYS’nin geliştirilmesi, uygulanması ve etkinliğinin sürekli iyileştirilmesine özel önem vermektedir.",
+    "guiding_principles": "Çalışma prensiplerimiz şunlardır:",
+    "principles": [
+      "Tüm süreçlerde şeffaflık ve güvenilirlik,",
+      "Sözleşme şartlarına uyum,",
+      "Müşteri memnuniyetine odaklanma,",
+      "Projelerin bütçesinde ve zamanında tamamlanması."
+    ],
+    "p6": "Temel hedefimiz, bu prensipleri tüm organizasyon tarafından benimsemek, eksiksiz şekilde uygulamak ve bu sayede rakiplerimize karşı avantaj elde etmektir. Eşsiz yaklaşımımızı mevcut ve potansiyel müşterilerimize doğru ve zamanında yansıtarak, uzun vadeli stratejik hedeflerimiz doğrultusunda gelişimimizi sürdürmektir.",
+    "p7": "Ayrıca, kalite hedeflerinin Kalite Politikası ile uyumlu, ölçülebilir, uygulanabilir, sunduğumuz ürün ve hizmetlere uygun ve müşteri memnuniyetini artırmaya yönelik olmasına özel önem verilmektedir."
+  },
+
+
+  "major_experience": {
+    "title": "MEFT MÜHENDİSLİK MAKİNA SANAYİ VE TİCARET A.Ş. MAJOR EXPERIENCE LIST",
+    "headers": {
+      "project": "Proje",
+      "scope": "Kapsam",
+      "quantity": "Miktar / Kapasite",
+      "location": "Lokasyon"
+    },
+    "rows": {
+      "united_piping": {
+        "project": "Borulama İşleri",
+        "scope": "Proses borulama sistemlerinin imalatı ve montajı",
+        "quantity": "28.500 WDI",
+        "location": "Irak"
+      },
+      "united_hydrotreater": {
+        "project": "Hidrotreater Ekipman Temini",
+        "scope": "Hidrotreater ünitesi proses ekipmanlarının imalatı ve teslimi",
+        "quantity": "14 ana ekipman",
+        "location": "Irak"
+      },
+      "lpg_vessel": {
+        "project": "Ekipman Temini",
+        "scope": "LPG mermi tanklarının imalatı ve teslimi",
+        "quantity": "2 LPG mermi tankı",
+        "location": "Türkiye"
+      },
+      "disa": {
+        "project": "Küresel Depolama Tankları",
+        "scope": "Küresel depolama tanklarının dizaynı, imalatı ve teslimi",
+        "quantity": "2 × 1.000 m³ küresel tank",
+        "location": "Avrupa"
+      },
+      "mina": {
+        "project": "Borulama İşleri",
+        "scope": "Depolama tankları, borulama imalatı ve montaj işleri",
+        "quantity": "4 × 15.000 m³ tank revizyonu",
+        "location": "Kuveyt"
+      },
+      "sitra": {
+        "project": "Ekipman Temini",
+        "scope": "Isı değiştiriciler ve basınçlı kapların imalatı ve temini",
+        "quantity": "8 ana ekipman",
+        "location": "Bahreyn"
+      },
+      "raslaffan": {
+        "project": "Borulama İşleri",
+        "scope": "Proses borulama imalatı ve montajı (Atölye İmalatı)",
+        "quantity": "22.000 WDI",
+        "location": "Katar"
+      },
+      "petrochemical": {
+        "project": "Ekipman Temini",
+        "scope": "Büyük kolon ve kapların imalatı",
+        "quantity": "10 proses ekipmanı",
+        "location": "Suudi Arabistan"
+      },
+      "basrah": {
+        "project": "Ekipman Temini",
+        "scope": "Basınçlı kaplar, eşanjörler ve reaktörlerin imalatı",
+        "quantity": "9 ana ekipman",
+        "location": "Irak"
+      },
+      "sohar": {
+        "project": "Depolama Tankları",
+        "scope": "Depolama tanklarının imalatı ve montajı",
+        "quantity": "5 × 12.000 m³ tank",
+        "location": "Umman"
+      },
+      "alzour": {
+        "project": "Ekipman Temini",
+        "scope": "Büyük basınçlı kapların imalatı",
+        "quantity": "11 ünite",
+        "location": "Kuveyt"
+      },
+      "petrorabigh": {
+        "project": "Ekipman Temini",
+        "scope": "Isı değiştirici, drum ve kapların imalatı ve temini",
+        "quantity": "10 ekipman",
+        "location": "Suudi Arabistan"
+      },
+      "storage": {
+        "project": "Depolama Tankları",
+        "scope": "Depolama tankları, borulama imalatı ve montaj işleri",
+        "quantity": "3 × 1000 m³ tank + borulama",
+        "location": "Türkiye"
+      },
+      "drums": {
+        "project": "Ekipman Temini",
+        "scope": "Drum ve kapların imalatı ve temini",
+        "quantity": "8 ünite",
+        "location": "Türkiye"
+      }
+    }
+  },
+
+   "process": {
+    "title_line1": "Proses ve",
+    "title_line2": "Tesis Tecrübelerimiz",
+    "intro": {
+      "p1": "MEFT olarak; petrokimya, rafineri, gübre ve özel kimyasallar alanında uluslararası standartlarda projelere imza atıyoruz. Deneyimimiz, hem mühendislik hem de anahtar teslimi uygulamalarda tesislerin yüksek verimlilik, güvenlik ve sürdürülebilirlik hedeflerine ulaşmasını sağlamaktadır.",
+      "p2": "Maleik Anhidrit’ten, gübre üretiminde kritik rol oynayan DAP ve Sülfürik Asit ünitelerine (Samsun Eti Bakır), madeni yağ tesislerinden (United Rafineri, Irak) rafinerilerin temel proseslerine kadar geniş bir yelpazede bilgi birikimimiz bulunmaktadır.",
+      "p3": "Bu bölümde; farklı sektörlere yönelik olarak gerçekleştirdiğimiz tesislerin girdi–proses–çıktı akışlarını, kullanım alanlarını ve referanslarımızı bulabilirsiniz. Her bir proses için özetlenen bilgiler, hem teknik yetkinliğimizi hem de endüstrideki güçlü konumumuzu ortaya koymaktadır."
+    },
+    "common": {
+      "input": "Girdi",
+      "process": "Proses",
+      "output": "Çıktı",
+      "use": "Kullanım Alanı"
+    },
+    "man": {
+      "title": "Maleik Anhidrit (MAN) Tesisi",
+      "p1": "Maleik Anhidrit, genellikle n-butanın katalitik oksidasyonu ile üretilir ve reçineler, polyesterler, kaplama ve katkı maddelerinde geniş kullanım alanı bulur. Bu proses, yüksek sıcaklıkta gerçekleşen kontrollü reaksiyonlarla katma değeri yüksek bir kimyasalın elde edilmesini sağlar.",
+      "p2": "Proje bu alandaki tecrübemizin güçlü bir referansıdır.",
+      "input": "n-Butan veya Benzol",
+      "process": "Katalitik oksidasyon ile maleik anhidrit buhar fazında elde edilir.",
+      "output": "Katı veya sıvı formda Maleik Anhidrit (MA)",
+      "use": "Reçine, polyester, tarım ilaçları, kaplama ve katkı maddeleri"
+    },
+    "fertilizer": {
+      "title": "Gübre Tesisleri (DAP, PAP, Sülfürik Asit)",
+      "p1": "Fosforik asit, amonyak ve kükürt bazlı proseslerle üretilen gübreler tarımın temel girdilerindendir. DAP ve PAP tesisleri ile Sülfürik Asit üretim üniteleri, granül formda yüksek verimli gübrelerin elde edilmesini sağlar. Bu alanda Samsun Eti Bakır Tesisleri önemli bir referansımızdır.",
+      "dap": "DAP (Diamonyum Fosfat)",
+      "dap_input": "Fosforik Asit + Amonyak",
+      "dap_process": "Asit ve amonyak reaktörde nötralize edilip granül hale getirilir.",
+      "dap_output": "DAP Gübre (%18 N, %46 P₂O₅)",
+      "pap": "PAP (Poliamonyum Fosfat / Triple Superfosfat)",
+      "pap_input": "Fosforik asit, sülfürik asit ve amonyak türevleri",
+      "pap_output": "Yüksek fosfat içerikli gübreler",
+      "h2so4": "Sülfürik Asit Ünitesi",
+      "h2so4_input": "Elementel Kükürt (S) veya Pirit",
+      "h2so4_process": "Kükürt yakılır, SO₂ → SO₃ dönüşümü için katalizör üzerinden geçirilir, ardından absorpsiyon kulesinde H₂SO₄ üretilir.",
+      "h2so4_output": "%98 Sülfürik Asit",
+      "h2so4_use": "Fosforik asit ve gübre üretimi, rafineri işlemleri"
+    },
+    "hydrotreater": {
+      "title": "Hydrotreater Üniteleri",
+      "p1": "Rafinerilerde bulunan hidrotreater üniteleri, nafta, dizel ve ağır fraksiyonların hidrojenle işlenerek kükürt ve diğer safsızlıklardan arındırılmasını sağlar. Bu sayede çevre standartlarına uygun, temiz yakıtlar üretilir.",
+      "input": "Rafineri nafta, dizel veya ağır fraksiyonlar",
+      "process": "Yüksek basınç altında hidrojenle, katalizör üzerinden kükürt, azot ve oksijen bileşikleri uzaklaştırılır.",
+      "output": "Düşük kükürtlü temiz yakıt (Euro V, Euro VI standardında)"
+    },
+    "lube": {
+      "title": "Madeni Yağ Tesisleri",
+      "p1": "Madeni yağ tesislerinde rafineriden elde edilen baz yağlar, özel katkılar ile harmanlanarak motor, endüstriyel ve hidrolik yağlara dönüştürülür. Bu proses, özellikle yüksek kalite kontrolü ve formülasyon tecrübesi gerektirir. Irak’ta United Rafineri bu alandaki uygulama deneyimimizin öne çıkan örneğidir.",
+      "input": "Viskozite kırılmış ağır mineral yağlar",
+      "process": "Rafineri baz yağları katkı maddeleri ile harmanlanır; gerektiğinde hidroişleme veya solvent rafinasyonu yapılır.",
+      "output": "Motor yağları, endüstriyel yağlar, gresler"
+    },
+    "solvent": {
+      "title": "Solvent Üretim Tesisleri",
+      "p1": "Nafta ve türevlerinden elde edilen solventler, boya, mürekkep ve kimya sanayi için kritik hammaddelerdir. Rafineri ve petrokimya entegrasyonunun bir parçası olan bu prosesler, yüksek saflık ve stabilite gerektirir.",
+      "input": "Nafta, propan, bütan gibi petrokimya türevleri",
+      "process": "Fraksiyonlama, hidrojenasyon veya ekstraksiyon ile rafine edilir.",
+      "output": "White Spirit, Hekzan, Toluen, Ksilen vb.",
+      "use": "Boya, mürekkep, yapıştırıcı, kimya sanayi"
+    },
+    "methanol": {
+      "title": "Metanol Tesisi",
+      "p1": "Doğalgazın reforming prosesi ile sentez gazına dönüştürülmesi ve katalitik reaksiyonlarla metanol elde edilmesi, enerji ve kimya endüstrisinde kritik bir üretim hattıdır. Metanol, yakıt katkısı ve çeşitli kimyasal proseslerin ana girdisidir.",
+      "input": "Doğalgaz (CH₄) veya kömür, su (buhar formunda), oksijen (kısmi oksidasyon için)",
+      "output": "Metanol (CH₃OH) — yan ürünler: CO₂, su, az miktarda ağır hidrokarbonlar"
+    },
+    "acn": {
+      "title": "Akrilonitril Tesisi",
+      "p1": "Propen, amonyak ve oksijenin katalitik amoksidasyonu ile akrilonitril üretilir. Akrilonitril, akrilik elyaf, ABS plastik ve kauçuk gibi birçok ileri ürünün hammaddesidir.",
+      "input": "Propen + Amonyak + Oksijen",
+      "process": "Katalitik amoksidasyon ile akrilonitril üretilir.",
+      "output": "Akrilonitril (AN) + yan ürün olarak Hidrojen Siyanür (HCN)",
+      "use": "Akrilik elyaf, ABS plastik, kauçuk"
+    },
+    "refinery": {
+      "title": "Rafinerilerde Öne Çıkan Prosesler",
+      "p1": "Rafinerilerde öne çıkan temel prosesler, ham petrolün ayrıştırılmasından değerli yakıt ve kimyasal ürünlerin üretimine kadar kritik bir zincir oluşturur.",
+      "items": {
+        "atm_vac": {
+          "title": "Atmosferik ve Vakum Distilasyonu",
+          "desc": "Ham petrolün ilk ayrıştırma ünitesi; benzin, dizel, fuel oil gibi temel ürünler elde edilir."
+        },
+        "fcc": {
+          "title": "Catalytic Cracking (FCC)",
+          "desc": "Ağır fraksiyonların katalizörlerle daha hafif ve değerli ürünlere dönüştürülmesi."
+        },
+        "reforming": {
+          "title": "Reforming",
+          "desc": "Oktan sayısını yükseltmek için naftanın aromatiklere dönüştürülmesi."
+        },
+        "isomer": {
+          "title": "Isomerization",
+          "desc": "Hafif parafinlerin daha değerli izomerlerine çevrilmesi."
+        },
+        "hydrocrack": {
+          "title": "Hydrocracking",
+          "desc": "Ağır ürünlerin hidrojenle işlenerek jet yakıtı, dizel gibi temiz yakıtlara dönüştürülmesi."
+        }
+      }
+    }
+  },
+
+  "footer": {
+  "usefulLinks": "Faydalı Bağlantılar",
+  "pitch": "Operasyonel verimliliğinizi kapsamlı endüstriyel servisimiz ile en üst düzeye çıkarın. Uzman ekibimiz, en iyi bakım, zamanında onarım ve ihtiyaçlarınıza özel çözümler sunar. Makine performansınızı artırmaya ve duruş süresini en aza indirmeye odaklanıyoruz. Ekipmanınızın ömrünü uzatmamıza ve işinizin sorunsuz ve güvenilir şekilde devam etmesine güvenin.",
+  "goTop": "Yukarı Çık",
+  "marquee1": "Yaratıcılık ile",
+  "marquee2": "İnovasyon",
+  "rights": "Tüm Hakları Saklıdır.",
+  "lead_top": "Yukarı Cık",
+  "lead_text": "Kapsamlı endüstriyel hizmetimizle operasyonel verimliliğinizi en üst düzeye çıkarın. Uzman ekibimiz, ihtiyaçlarınıza özel birinci sınıf bakım, zamanında onarım ve özelleştirilmiş çözümler sunar. Amacımız, duruş sürelerini en aza indirmek ve makinelerinizin performansını artırarak kesintisiz ve verimli operasyonlar sağlamaktır. Ekipmanınızın ömrünü uzatmamıza ve işinizi her gün sorunsuz ve güvenilir şekilde sürdürmenize güvenebilirsiniz.",
+  "ethics_data_title": "Etik & Uyum, Kişisel Verilerin Korunması",
+  "presidents_message": "Başkanın Mesajı",
+  "ethics_policy": "Etik Politikası",
+  "human_rights_policy": "İnsan Hakları Politikası",
+
+  "ethics_compliance_title": "Etik & Uyum",
+  "hse_policy": "İSG Politikası",
+  "quality_policy": "Kalite Politikası",
+  "quality_mgmt": "Kalite Yönetim Yaklaşımı"
+}
+
+}

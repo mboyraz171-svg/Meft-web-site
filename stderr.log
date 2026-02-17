@@ -1,0 +1,1782 @@
+node:internal/modules/esm/resolve:1204
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /home/meftcom1/Meft/app.js
+    at packageResolve (node:internal/modules/esm/resolve:873:9)
+    at moduleResolve (node:internal/modules/esm/resolve:946:18)
+    at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:642:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:591:25)
+    at ModuleLoader.getModuleJobForRequire (node:internal/modules/esm/loader:347:53)
+    at new ModuleJobSync (node:internal/modules/esm/module_job:333:34)
+    at ModuleLoader.importSyncForRequire (node:internal/modules/esm/loader:320:11)
+    at loadESMFromCJS (node:internal/modules/cjs/loader:1371:24)
+    at Module._compile (node:internal/modules/cjs/loader:1511:5) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v20.19.4
+Error: Cannot find module 'ejs'
+Require stack:
+- /home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js
+- /home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js
+- /home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/express.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1212:15)
+    at Module._load (node:internal/modules/cjs/loader:1043:27)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at new View (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:81:14)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:587:12)
+    at ServerResponse.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/response.js:1049:7)
+    at getIndexPage (file:///home/meftcom1/Meft/controller/pageController.js:4:7)
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:149:13)
+node:internal/modules/esm/resolve:1204
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /home/meftcom1/Meft/app.js
+    at packageResolve (node:internal/modules/esm/resolve:873:9)
+    at moduleResolve (node:internal/modules/esm/resolve:946:18)
+    at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:642:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:591:25)
+    at ModuleLoader.getModuleJobForRequire (node:internal/modules/esm/loader:347:53)
+    at new ModuleJobSync (node:internal/modules/esm/module_job:333:34)
+    at ModuleLoader.importSyncForRequire (node:internal/modules/esm/loader:320:11)
+    at loadESMFromCJS (node:internal/modules/cjs/loader:1371:24)
+    at Module._compile (node:internal/modules/cjs/loader:1511:5) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v20.19.4
+node:internal/modules/esm/resolve:1204
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /home/meftcom1/Meft/app.js
+    at packageResolve (node:internal/modules/esm/resolve:873:9)
+    at moduleResolve (node:internal/modules/esm/resolve:946:18)
+    at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:642:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:591:25)
+    at ModuleLoader.getModuleJobForRequire (node:internal/modules/esm/loader:347:53)
+    at new ModuleJobSync (node:internal/modules/esm/module_job:333:34)
+    at ModuleLoader.importSyncForRequire (node:internal/modules/esm/loader:320:11)
+    at loadESMFromCJS (node:internal/modules/cjs/loader:1371:24)
+    at Module._compile (node:internal/modules/cjs/loader:1511:5) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v20.19.4
+node:internal/modules/esm/resolve:1204
+    throw error;
+    ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /home/meftcom1/Meft/app.js
+    at packageResolve (node:internal/modules/esm/resolve:873:9)
+    at moduleResolve (node:internal/modules/esm/resolve:946:18)
+    at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:642:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:591:25)
+    at ModuleLoader.getModuleJobForRequire (node:internal/modules/esm/loader:347:53)
+    at new ModuleJobSync (node:internal/modules/esm/module_job:333:34)
+    at ModuleLoader.importSyncForRequire (node:internal/modules/esm/loader:320:11)
+    at loadESMFromCJS (node:internal/modules/cjs/loader:1371:24)
+    at Module._compile (node:internal/modules/cjs/loader:1511:5) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v20.19.4
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+Error: Failed to lookup view "index" in views directory "/home/meftcom1/Meft/views"
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:597:17)
+    at ServerResponse.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/response.js:1049:7)
+    at file:///home/meftcom1/Meft/app.js:48:7
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at /home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:280:10)
+Error: Failed to lookup view "index" in views directory "/home/meftcom1/Meft/views"
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:597:17)
+    at ServerResponse.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/response.js:1049:7)
+    at file:///home/meftcom1/Meft/app.js:48:7
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at /home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:280:10)
+Error: Failed to lookup view "index" in views directory "/home/meftcom1/Meft/views"
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:597:17)
+    at ServerResponse.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/response.js:1049:7)
+    at file:///home/meftcom1/Meft/app.js:48:7
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at /home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:280:10)
+Error: Failed to lookup view "index" in views directory "/home/meftcom1/Meft/views"
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:597:17)
+    at ServerResponse.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/response.js:1049:7)
+    at file:///home/meftcom1/Meft/app.js:48:7
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at /home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/router/index.js:280:10)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)
+ReferenceError: /home/meftcom1/Meft/views/index.ejs:6
+    4| 
+    5|   <!-- header-start -->
+ >> 6|   <%- include("partials/_menu") %>
+    7|   <!-- header-end -->
+    8| 
+    9|   <!-- hero-start -->
+
+/home/meftcom1/Meft/views/partials/_menu.ejs:14
+    12|         <ul id="main-nav" class="nav navbar-nav clearfix">
+    13|           <li>
+ >> 14|             <a class="<%= link === 'home' ? 'is-active' : '' %>" href="/">
+    15|               <%= __('nav.home') %>
+    16|             </a>
+    17|           </li>
+
+link is not defined
+    at eval ("/home/meftcom1/Meft/views/partials/_menu.ejs":12:26)
+    at _menu (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at include (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:701:39)
+    at eval ("/home/meftcom1/Meft/views/index.ejs":13:17)
+    at index (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:703:17)
+    at tryHandleCache (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:274:36)
+    at exports.renderFile [as engine] (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/ejs/lib/ejs.js:491:10)
+    at View.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:657:10)
+    at Function.render (/home/meftcom1/nodevenv/Meft/20/lib/node_modules/express/lib/application.js:609:3)

@@ -1,0 +1,84 @@
+<%
+// Güvenli varsayılanlar (undefined ise patlamasın)
+const activeLink = (typeof link !== "undefined" && link) ? link : "";
+const activeLang =
+  (typeof lang !== "undefined" && lang) ||
+  (typeof locals !== "undefined" && locals.lang) ||
+  (typeof locale !== "undefined" && locale) ||
+  "";
+%>
+
+<div class="fx-header-6-area txa_sticky_header">
+  <div class="fx-header-3-container">
+    <!-- header-main -->
+    <div class="fx-header-6-main">
+      <!-- logo -->
+      <a href="/" aria-label="name" class="fx-header-6-main-logo">
+        <img src="/assets/img/logo/Logo.png" alt="MEFT Construction and Industry" />
+      </a>
+
+      <!-- menu -->
+      <nav class="main-navigation has-header-6 fx-ml-auto d-none d-lg-block">
+        <ul id="main-nav" class="nav navbar-nav clearfix">
+          <li>
+            <a class="<%= activeLink === 'home' ? 'is-active' : '' %>" href="/">
+              <%= __('nav.home') %>
+            </a>
+          </li>
+
+          <li>
+            <a class="<%= activeLink === 'about' ? 'is-active' : '' %>" href="/about">
+              <%= __('nav.about') %>
+            </a>
+          </li>
+
+          <li class="dropdown">
+            <a class="<%= activeLink === 'engineering' ? 'is-active' : '' %>" href="/engineering">
+              <%= __('nav.engineering') %>
+            </a>
+
+            <ul class="dropdown-menu clearfix">
+              <li><a href="/process"><%= __('nav.process_design') %></a></li>
+              <li><a href="/mechanical"><%= __('nav.mechanical_design') %></a></li>
+            </ul>
+          </li>
+
+          <li>
+            <a class="<%= activeLink === 'project' ? 'is-active' : '' %>" href="/project">
+              <%= __('nav.project') %>
+            </a>
+          </li>
+
+          <li>
+            <a class="<%= activeLink === 'businessline' ? 'is-active' : '' %>" href="/businessline">
+              <%= __('nav.businessline') %>
+            </a>
+          </li>
+
+          <li>
+            <a class="<%= activeLink === 'contact' ? 'is-active' : '' %>" href="/contact">
+              <%= __('nav.contact') %>
+            </a>
+          </li>
+
+          <!-- Dil seçimi -->
+          <li style="margin-left: 16px">
+            <a href="/setlang/en" class="<%= activeLang === 'en' ? 'active' : '' %>">EN</a>
+          </li>
+          <li style="margin-left: 16px">
+            <a href="/setlang/tr" class="<%= activeLang === 'tr' ? 'active' : '' %>">TR</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- action-btn -->
+      <div class="fx-header-6-action-link d-flex align-items-center justify-content-end">
+        <!-- sidebar-btn -->
+        <button type="button" aria-label="name" class="fx-menu-btn-1 offcanvas_toggle">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

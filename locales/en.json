@@ -1,0 +1,532 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "photos": "Photos",
+    "users": "Users",
+    "contact": "Contact",
+    "engineering": "Engineering",
+    "businessline": "Business Line",
+    "project": "Projects",
+    "need_help": "need help? talk to an expert",
+    "process_design": "Process Design",
+    "mechanical_design": "Mechanical Design"
+  },
+  "hero": {
+    "title": "Innovating Today, Shaping the Future",
+    "discover": "Discover More",
+    "about-title": "MEFT Construction and Industry: Trusted Partner for Industrial Excellence"
+  },
+  "serve": {
+    "industries": "industries we serve",
+    "ourServices": "Our Services"
+  },
+  "services": {
+    "engineering": "Engineering",
+    "pressurized": "Pressurized Equipment",
+    "projectManagement": "Project Management",
+    "siteFabrication": "Site Fabrication",
+    "construction": "Construction",
+    "info": "What We Do",
+    "weAre":"Our operations encompass a broad spectrum—spanning from large-scale civil engineering projects to refinery and petrochemical facilities; from the development of satellite towns to complex industrial processing plants; and from pipelines and marine constructions to power generation, electrical installations, and communication systems."
+  },
+  "about": {
+    "story": {
+      "whoWeAre": "Who We Are",
+      "tagline": "Comprehensive EPC solutions with 10+ years of expertise, ensuring quality, safety, and on-time delivery.",
+      "p1": "MEFT Construction and Industry Joint Stock Company has over 10 years of experience, providing comprehensive engineering, procurement, fabrication, and installation services to leading clients in the construction, power, oil, gas, and chemicals industries.",
+      "p2": "We deliver comprehensive, end-to-end solutions—from detailed engineering to commissioning—specializing in pressure vessels, field tanks, spherical tanks, and other pressure equipment.",
+      "card1": {
+        "title": "Our range of services includes:",
+        "body": "Engineering: Steel structures, pressure vessels, field tanks, spherical tanks, piping and plant engineering <br/> Procurement: Structural components, pressure vessel components, mechanical equipment, piping, valves, and support systems <br/> Fabrication: Automated and robotic welded fabrication"
+      },
+      "card2": {
+        "title": "Our range of services includes:",
+        "body": "Machining <br/> Modularization <br/> Erection and Installation Services <br/> With its strong technical expertise and customer-oriented approach, MEFT Construction and Industry prioritizes quality, safety, and on-time delivery in every project."
+      }
+    },
+    "presidents_message_desc": "At MEFT, we are committed to protecting and strengthening our reputation with trust, integrity, and business ethics.",
+  "ethics_policy_desc": "MEFT is dedicated to upholding its ethical culture with honesty, fairness, respect, and compliance with laws, creating sustainable value.",
+  "human_rights_policy_desc": "MEFT accepts respect for human rights as a core responsibility in all operations, ensuring a fair, safe, and sustainable working environment.",
+  "hse_policy_desc": "MEFT is committed to providing a healthy and safe workplace, protecting the environment, and minimizing risks for sustainable growth.",
+  "quality_policy_desc": "MEFT aims to exceed customer expectations by maintaining uncompromising quality and continuously improving all processes.",
+  "quality_mgmt_desc": "MEFT’s quality management approach, based on ISO 9001, emphasizes customer satisfaction, transparency, and continuous improvement."
+  },
+  "sections": {
+    "boardOfDirectors": "Board of Directors"
+  },
+  "roles": {
+    "coFounder": "Co-Founder"
+  },
+  "projects": {
+    "about": {
+      "title": "We are MEFT",
+      "p1": "MEFT Engineering & Contracting is a dynamic and trusted international player, combining strong engineering know-how with decades of hands-on experience in complex industrial projects. Our story is rooted in a deep passion for engineering excellence and innovation, and it continues to grow with every project we deliver across the globe.",
+      "p2": "From pressure vessels to petrochemical complexes, from storage tanks to turnkey process plants, MEFT stands as a reliable partner in engineering, procurement, fabrication, and construction (EPC) services. Our operations span across Türkiye, the Middle East, Europe, and beyond, with a reputation built on quality, safety, and integrity.",
+      "p3": "What sets MEFT apart is not only our technical expertise but also our culture of collaboration, transparency, and responsibility. We take pride in delivering projects on time and within budget, while always safeguarding people, communities, and the environment.",
+      "p4": "Certified under ISO 9001, ISO 14001, ISO 45001, and ISO 27001, we uphold the highest international standards in quality, safety, environmental stewardship, and information security. Our commitment to sustainable growth and innovation drives us forward as we build a better tomorrow for our clients, employees, and stakeholders."
+    },
+
+    "intro": {
+      "p1": "MEFT Construction and Industry stands out in the industry with its engineering excellence. As one of the rare companies capable of managing all technical phases—from concept to commissioning—in-house, MEFT delivers value not only as a manufacturer but also as a design and engineering partner.",
+      "p2": "Our engineering department operates with a strong infrastructure that complies with international standards and offers advanced technical solutions. We provide:",
+      "list": {
+        "thermal": "Thermal and mechanical analyses",
+        "stress": "Stress and strength calculations",
+        "modeling": "3D modeling and detailed design",
+        "code": "Code-compliant engineering (ASME, EN, API, etc.)"
+      },
+      "mvv": {
+        "mission": {
+          "title": "OUR MISSION",
+          "text": "We aim to create value for all stakeholders by combining engineering expertise with innovation and responsible business conduct. With a focus on profitability, growth, and sustainability, MEFT is dedicated to delivering world-class projects while contributing positively to society, the environment, and future generations."
+        },
+        "vision": {
+          "title": "OUR VISION",
+          "text": "To be a recognized global force in engineering and contracting, leading with innovation, sustainability, and technical excellence in every region where we operate."
+        },
+        "values": {
+          "title": "OUR VALUES",
+          "items": [
+            "Innovation & Learning – Always evolve, embrace new opportunities, and lead with creativity.",
+            "Excellence in Expertise – Focus on what we do best and deliver it at the highest standards.",
+            "Integrity & Trust – Be transparent, keep promises, and build long-lasting relationships.",
+            "People First – Protect, support, and empower our employees and partners.",
+            "Sustainability – Respect nature, conserve resources, and prioritize safety at every step.",
+            "Hard Work & Humility – Work with discipline, speak with purpose, and never let ambition compromise our values.",
+            "Knowledge & Science – Let engineering, technology, and technical know-how be our guide."
+          ]
+        }
+      }
+    },
+
+    "complexity": {
+      "title": "Turning Complexity into Reliable Solutions",
+      "p1": "With a highly skilled team and advanced tools, we turn complex requirements into practical and safe solutions, ensuring technical accuracy and cost efficiency in every stage of a project.",
+      "p2": "In addition, MEFT is one of the few companies in Turkey capable of manufacturing spherical tanks, which require exceptional engineering precision, special welding methods, and expert-level project planning—further proving our position as a trusted and capable partner in the industry."
+    },
+
+    "scope": {
+      "title": "Our scope of services includes:",
+      "pressureVessels": { "title": "Pressure Vessels:", "desc": "Code-compliant design and fabrication for high-pressure applications" },
+      "sphericalTanks": { "title": "Spherical Tanks:", "desc": "Complex engineering and fabrication requiring specialized expertise" },
+      "fieldErected": { "title": "Field-Erected Tanks:", "desc": "On-site installation of large-capacity storage systems" },
+      "storageFacilities": { "title": "Storage Facilities:", "desc": "Industrial storage solutions for liquids and gases" },
+      "mechanicalInstallation": { "title": "Mechanical Installation:", "desc": "Especially in refineries and petrochemical plants, including piping, equipment installation, and integration" },
+      "onSiteFabrication": { "title": "On-Site Fabrication:", "desc": "Welding, assembly, testing, and commissioning directly at project sites" },
+      "turnkeyPlants": { "title": "Turnkey Industrial Plants:", "desc": "Complete EPC (Engineering, Procurement, Construction) solutions from design to startup" }
+    },
+
+    "commitment": "MEFT Construction and Industry is committed to delivering quality, safety, and on-time completion in every project, maintaining its reputation as a reliable partner in both domestic and international markets.",
+    "gallery": "Gallery"
+  },
+  "engineering": {
+    "our_engineering": "Our Engineering",
+    "our_approach": "Our Approach",
+    "trust_title": "MEFT: Reliable Industrial Solutions",
+    "description": "MEFT provides end-to-end solutions from detailed engineering to commissioning for pressure vessels, spherical tanks, heat exchangers, storage tanks, and modular skids. Our designs are optimized according to ASME, EN, and API standards to ensure safety, efficiency, and sustainability.",
+    "service_areas": "Our Service Areas",
+
+    "pressure_vessels": "Pressure Vessels & Spherical Tanks",
+    "heat_exchangers": "Heat Exchangers (Mechanical & Thermal Design)",
+    "storage_tanks": "Storage Tanks (API 650 / EN 14015)",
+    "modular_skid": "Modular Skid & Piping Stress Analysis",
+    "fea_cfd": "FEA and CFD Solutions",
+    "fatigue": "Fatigue & Damage Mechanism Analysis",
+
+    "software_used": "Software We Use",
+    "software_desc": "MEFT engineers use the most advanced commercial software in the industry:",
+
+    "engineering_management": "Engineering & Project Management",
+    "engineering_management_desc": "The MEFT Construction and Industry team is involved in every stage of projects:",
+    "feasibility": "Feasibility Studies",
+    "basic_detailed": "Basic & Detailed Engineering",
+    "fab_drawings": "Fabrication Drawings",
+    "install_comm": "Installation & Commissioning Support",
+
+    "installation": "Installation",
+    "manufacturing": "Manufacturing",
+    "engineering_label": "Engineering",
+
+    "references": "References",
+    "references_desc": "MEFT participates in global projects for refineries, petrochemical plants, energy, and chemical facilities.",
+    "ref_spherical": "Spherical Vessels",
+    "ref_columns": "Columns",
+    "ref_man": "MAN Unit"
+  },
+
+  "contact": {
+    "heroTitle": "Discover Us Through Our Updated Contact Methods.",
+    "heroSubtitle": "Stay connected with us through our newly updated contact methods. Experience faster, more efficient",
+    "sectionKicker": "Contact Us Today",
+    "sectionTitle": "Discover How Our Solutions Can Help You Achieve Your Goals",
+    "addressTitle": "Address:",
+    "country": "Türkiye",
+    "getInTouch": "get in touch:",
+    "form": {
+      "firstNameLabel": "First name",
+      "firstNamePh": "First Name",
+      "lastNameLabel": "Last name",
+      "lastNamePh": "Last Name",
+      "phoneLabel": "Phone",
+      "phonePh": "Phone Number",
+      "emailLabel": "Email",
+      "emailPh": "Email Address",
+      "messageLabel": "Message",
+      "messagePh": "Write your message here...",
+      "submit": "submit now",
+      "sending": "Sending...",
+      "sentOk": "Message sent successfully!",
+      "sentFail": "Failed to send",
+      "netErr": "Network error:"
+    }
+  },
+
+  "presidents": {
+  "title": "President’s Message",
+  "salutation": "Dear Colleagues,",
+  "p1": "At MEFT, we take pride in being recognized as a reliable and respected institution, built upon a culture of integrity, professionalism, and strong communication with both our community and our business partners. Over the years, our growing credibility has become one of our most valuable assets, helping us play an important role in building, maintaining, and encouraging trust within the engineering and contracting industry.",
+  "p2": "This culture forms the very foundation of MEFT and all our affiliated companies, and is well acknowledged and appreciated by our clients and partners worldwide.",
+  "p3": "As is commonly known, even the credibility of the most powerful and reputable companies can be damaged by the actions of one or more individuals acting against internationally accepted rules of business ethics. In such cases, the reputation and trust that has been built through the diligent and dedicated efforts of all members over many years may be lost in a very short time.",
+  "p4": "For this reason, safeguarding and enhancing our credibility is not only the responsibility of our management but also of each and every one of us. The integrity of MEFT depends on all employees working together in harmony, in line with the values and positive perception that define us. Maintaining this credibility requires every individual to act correctly, to be aware of its value, and to comply with the principles and standards that guide our business.",
+  "p5": "Dear colleagues, these principles and rules are the guiding framework for all of us in conducting and managing our business. I kindly invite you to carefully read, review, and fully understand them. You are also encouraged to participate in the training sessions that will be provided and to consult our Compliance and Legal teams whenever you need clarification or guidance.",
+  "p6": "I am confident that with the awareness, responsibility, and dedication you will show in complying with these principles, MEFT will continue to protect and strengthen its credibility, further enhancing the trust we have established in our markets.",
+  "quote": "Thank you in advance for your support of our Company’s stance, your contributions, and your dedication to upholding these values.",
+  "closing": "Best Regards,",
+  "signature_role": "BOARD OF DIRECTORS",
+  "company": ""
+  },
+
+  "ethics": {
+    "title": "ETHICS POLICY",
+    "subtitle": "Ethics Policy",
+    "p1": "Since its foundation, MEFT has aimed to be honest, hardworking, and responsible, committed to fundamental human rights and universal principles, and has turned this ideal into reality through an understanding of love, respect, patience, tolerance, cooperation, fairness, and innovation. In this regard, ethical rules are considered one of the cornerstones of MEFT’s corporate culture.",
+    "p2": "The sense of responsibility towards customers, employees, shareholders, suppliers, business partners, competitors, the environment, and society, adopted by the senior management and all employees of the Company, is based on honesty, confidentiality of trade secrets and personal information, avoidance of conflicts of interest, and full compliance with laws and regulations. Within this framework, MEFT adopts the following principles:",
+    "list": [
+      "Expects its employees to be honest, fair, and reliable in their work, to respect moral values, and to apply the highest standards of conduct.",
+      "Respects employee rights, privacy, and personal rights; does not allow discrimination; aims to create a fair, constructive, innovative, and trustworthy environment where different ideas can be freely expressed, and encourages all employees to contribute to this goal.",
+      "Takes economic, environmental, and social dimensions into account in order to create long-term and sustainable value in its business.",
+      "Complies with the legislation of the countries in which it operates, supports a fair competition environment, and does not tolerate bribery or corruption under any circumstances.",
+      "Establishes written rules to prevent conflicts of interest and transparently communicates the rules on the use of MEFT Group’s assets.",
+      "Supports the fight against money laundering and the financing of terrorism, and under no circumstances tolerates actions that violate laws and regulations.",
+      "Defines the organization, responsibilities, execution, and implementation principles for the monitoring of ethical issues; ensures that investigations within the company are conducted with impartiality, confidentiality, and fairness; and communicates its policies, procedures, ethical rules, and investigation principles to its employees.",
+      "Shares its Code of Business Ethics with employees, managers, group companies, and business partners in order to provide guidance, raise awareness, and offer practical solutions in case of ethical concerns."
+    ]
+  },
+
+  "human": {
+    "title": "HUMAN RIGHTS POLICY",
+    "p1": "MEFT conducts its operations with full awareness of the principle of sustainability and a strong commitment to respecting human rights in all geographies where it operates. We recognize that our long-term success is directly linked to the well-being of our employees, partners, and the communities we engage with.",
+    "p2": "In order to fulfill this commitment, MEFT acts in accordance with the following principles:",
+    "list": [
+      "Identifies potential human rights risks arising from its operations and undertakes proactive efforts to minimize them.",
+      "Commits to non-discrimination, does not employ child labor or forced labor, and respects employees’ rights to unionize and engage in collective bargaining.",
+      "Abides by international conventions on human rights and social justice to which Türkiye is a party.",
+      "Respects the rights of local communities in the countries where it operates.",
+      "Ensures compliance with legally mandated rights and regulations in all operating regions.",
+      "Avoids any activity that could lead to crimes or human rights violations, and ensures that management and all personnel act in accordance with this principle.",
+      "Guarantees fairness and equality throughout recruitment, training, career planning, compensation management, and workplace practices, making no distinction based on gender, ethnicity, religion, language, race, nationality, age, physical capacity, pregnancy, marital status, sexual orientation, union membership, political opinions, or similar grounds.",
+      "Respects employees’ legally recognized rights to association, assembly, organization, collective bargaining, and freedom of expression.",
+      "Provides employees and business partners with a safe and healthy working environment, taking all necessary HSE (Health, Safety & Environment) measures, and ensuring training, awareness, and competency in these areas.",
+      "Maintains a workplace free from abuse, intimidation, and harassment; encourages employees to speak up and report incidents without fear of retaliation.",
+      "Complies fully with all laws and regulations concerning wages, working hours, and overtime in the countries where it operates."
+    ],
+    "p3": "At MEFT, we view respect for human rights not only as a legal obligation but also as an essential part of our corporate culture and ethical values."
+  },
+
+ "hse": {
+    "title": "HSE POLICY",
+    "p1": "The vision of MEFT is to continuously improve its operations in line with the expectations of its stakeholders and to minimize any potential harm to employees, third parties, property, and the environment during its activities.",
+    "p2": "MEFT is committed to providing a safe and healthy workplace, protecting the environment, and acting in accordance with the following principles:",
+    "list": [
+      "Take responsibility for health, safety, and environment (HSE) at all levels of the organization and comply with all relevant legislation, regulations, standards, and customer requirements.",
+      "Enhance employees’ contribution, competence, involvement, and motivation by encouraging their participation in management systems, ensuring a safe working environment.",
+      "Build and maintain a positive safety culture in which every employee, subcontractor, and visitor feels free to report non-conformances, unsafe conditions, or any other HSE concern.",
+      "Encourage all employees, through leadership, to adopt a process-based approach and risk-based thinking.",
+      "Identify and address risks and opportunities that could impact people, assets, and the environment, and take reasonable precautions to eliminate hazards and reduce risks.",
+      "Ensure that employees are aware of related risks and carry out their duties in a safe manner, protecting their own health and safety as well as that of others, in line with company policies and procedures.",
+      "Identify potential emergency situations and take proactive measures to be fully prepared.",
+      "Take all necessary actions to prevent incidents, injuries, and occupational illnesses.",
+      "Grant authority and responsibility to all employees to stop unsafe work.",
+      "Protect the environment by preventing pollution, reducing the carbon footprint, and conserving energy and natural resources to support sustainability.",
+      "Implement an effective grievance mechanism to ensure that stakeholder expectations are addressed.",
+      "Increase the efficiency of management systems, continuously monitor, and improve their implementation.",
+      "Ensure that all goods and materials are procured, used, and disposed of with a life cycle perspective, both within the organization and by selected suppliers, in order to minimize environmental impact.",
+      "Minimize waste generation by prioritizing reduction, reuse, and recycling measures."
+    ],
+    "p3": "At MEFT, HSE is not only a responsibility but also a fundamental value, embedded in every stage of our operations to ensure sustainable growth and long-term success."
+  },
+
+"quality": {
+    "title": "QUALITY POLICY",
+    "p1": "At MEFT, our priority is to consistently meet or exceed our clients’ expectations while responsibly managing all quality-related risks in the products and services we deliver.",
+    "p2": "We are committed to never compromising on quality by:",
+    "list_commit": [
+      "Fostering a strong culture of quality management within leadership and across all levels of the organization.",
+      "Identifying and managing risks associated with the realization of products and services.",
+      "Promoting a process-based approach and risk-oriented thinking, supported by effective root cause analysis.",
+      "Learning from experiences and applying best practices to continuously enhance performance.",
+      "Understanding the requirements and expectations of our clients and stakeholders, ensuring projects meet both customer satisfaction goals and applicable regulatory and code requirements.",
+      "Adhering to our quality management system (QMS) requirements while promoting communication and transparency for its effective implementation.",
+      "Ensuring that all processes are executed efficiently and effectively."
+    ],
+    "p3": "To fulfill this commitment, MEFT will:",
+    "list_fulfill": [
+      "Continuously improve its quality management system and overall performance.",
+      "Ensure that the needs and expectations of stakeholders, internal and external issues, and quality objectives are understood by all employees, and encourage their participation through training, education, and communication.",
+      "Deploy competent resources to implement, maintain, and improve the QMS at all times.",
+      "Ensure customer satisfaction by maintaining open and effective communication.",
+      "Promote knowledge sharing and spread lessons learned and best practices throughout the organization.",
+      "Continuously improve time and cost efficiency in project delivery.",
+      "Maintain a systematic, risk-based process approach across all operations."
+    ],
+    "p4": "At MEFT, delivering on customer expectations is a corporate responsibility that begins with Top Management and extends through every level of the organization. Our leadership is actively engaged in directing and supporting teams to strengthen MEFT’s quality mindset. Each and every employee, at all levels, is responsible for recognizing the quality risks associated with their work and contributing to the processes that mitigate these risks."
+  },
+
+ "qma": {
+    "title": "QUALITY MANAGEMENT APPROACH",
+    "p1": "MEFT is a strong family that has achieved significant success in different geographies by preserving its values built over the years and continuously evolving with every new project.",
+    "p2": "Our Quality Management System (QMS) is established and implemented based on the “process approach” principle defined in the ISO 9001 standard.",
+    "applied_with": "The QMS is applied in compliance with:",
+    "applied_list": [
+      "Local conditions of the countries and regions where we operate,",
+      "Legal and regulatory requirements,",
+      "Employer and project-specific requirements."
+    ],
+    "p3": "It is continuously adapted and improved according to the unique characteristics of each project.",
+    "p4": "All MEFT employees are responsible for implementing the QMS. To strengthen this culture, we provide regular Quality Awareness Trainings, ensuring that every employee is aligned with our quality mindset.",
+    "p5": "MEFT attaches particular importance to the development, implementation, and continuous improvement of the efficiency of its QMS.",
+    "guiding_principles": "Our guiding principles include:",
+    "principles": [
+      "Transparency and reliability in all processes,",
+      "Compliance with contract terms and obligations,",
+      "A strong focus on customer satisfaction,",
+      "Completing every project within budget and on time."
+    ],
+    "p6": "Our fundamental objective is to fully internalize these principles across the organization, to ensure complete compliance, and to create an advantage over competitors by correctly and timely reflecting our uniqueness to our clients and stakeholders, while pursuing our long-term strategic targets.",
+    "p7": "Special emphasis is placed on ensuring that our quality objectives are compatible with our Quality Policy, measurable, applicable, relevant to our products and services, and always directed toward enhancing customer satisfaction."
+  },
+
+ "major_experience": {
+    "title": "MEFT Construction and Industry MAJOR EXPERIENCE LIST",
+    "headers": {
+      "project": "Project",
+      "scope": "Scope",
+      "quantity": "Quantity / Capacity",
+      "location": "Location"
+    },
+    "rows": {
+      "united_piping": {
+        "project": "Piping Works",
+        "scope": "Fabrication & erection of process piping systems",
+        "quantity": "28,500 WDI",
+        "location": "Iraq"
+      },
+      "united_hydrotreater": {
+        "project": "Hydrotreater Equipment Supply",
+        "scope": "Fabrication & delivery of process equipment for hydrotreater unit",
+        "quantity": "14 major equipment",
+        "location": "Iraq"
+      },
+      "lpg_vessel": {
+        "project": "Equipment Supply",
+        "scope": "Fabrication & delivery of LPG bullet tanks",
+        "quantity": "2 LPG vessel (bullet tank)",
+        "location": "Turkey"
+      },
+      "disa": {
+        "project": "Spherical Storage Vessels",
+        "scope": "Design, fabrication & delivery of spherical storage tanks",
+        "quantity": "2 × 1,000 m³ spherical vessel",
+        "location": "Europe"
+      },
+      "mina": {
+        "project": "Piping Works",
+        "scope": "Storage tanks, piping fabrication & erection works",
+        "quantity": "4 × 15,000 m³ tanks revisions",
+        "location": "Kuwait"
+      },
+      "sitra": {
+        "project": "Equipment Supply",
+        "scope": "Supply & fabrication of heat exchangers and pressure vessels",
+        "quantity": "8 major equipment",
+        "location": "Bahrain"
+      },
+      "raslaffan": {
+        "project": "Piping Works",
+        "scope": "Fabrication & erection of process piping (Shop Fabrication)",
+        "quantity": "22,000 WDI",
+        "location": "Qatar"
+      },
+      "petrochemical": {
+        "project": "Equipment Supply",
+        "scope": "Fabrication of large columns & vessels",
+        "quantity": "10 process equipment",
+        "location": "Saudi Arabia"
+      },
+      "basrah": {
+        "project": "Equipment Supply",
+        "scope": "Fabrication of pressure vessels, exchangers and reactors",
+        "quantity": "9 major equipment",
+        "location": "Iraq"
+      },
+      "sohar": {
+        "project": "Tank Project",
+        "scope": "Fabrication & erection of storage tanks",
+        "quantity": "5 × 12,000 m³ tanks",
+        "location": "Oman"
+      },
+      "alzour": {
+        "project": "Equipment Supply",
+        "scope": "Fabrication of large pressure vessels",
+        "quantity": "11 units",
+        "location": "Kuwait"
+      },
+      "petrorabigh": {
+        "project": "Equipment Supply",
+        "scope": "Fabrication & supply of heat exchangers, drums and vessels",
+        "quantity": "10 equipment",
+        "location": "Saudi Arabia"
+      },
+      "storage": {
+        "project": "Tank Project",
+        "scope": "Storage tanks, piping fabrication & erection works",
+        "quantity": "3 × 1000 m³ Storage Tank + Piping",
+        "location": "Turkey"
+      },
+      "drums": {
+        "project": "Equipment Supply",
+        "scope": "Fabrication & supply of drums and vessels",
+        "quantity": "8 units",
+        "location": "Turkey"
+      }
+    }
+  },
+
+    "process": {
+    "title_line1": "Process and",
+    "title_line2": "Plant Experience",
+    "intro": {
+      "p1": "At MEFT, we deliver projects to international standards across petrochemicals, refining, fertilizers, and specialty chemicals. Our experience helps plants achieve high efficiency, safety, and sustainability targets in both engineering and turnkey execution.",
+      "p2": "Our know-how spans a wide range—from Maleic Anhydride and critical fertilizer units such as DAP and Sulfuric Acid (Samsun Eti Bakır) to lube oil plants (United Refinery, Iraq) and core refinery processes.",
+      "p3": "In this section, you can find input–process–output flows, use cases, and references for the plants we have delivered in different sectors. The summaries for each process highlight our technical capability and strong position in the industry."
+    },
+    "common": {
+      "input": "Input",
+      "process": "Process",
+      "output": "Output",
+      "use": "Use Case"
+    },
+    "man": {
+      "title": "Maleic Anhydride (MAN) Plant",
+      "p1": "Maleic Anhydride is typically produced via catalytic oxidation of n-butane and is widely used in resins, polyesters, coatings, and additives. The process yields a high-value chemical through controlled high-temperature reactions.",
+      "p2": "The project is a strong reference for our expertise in this field.",
+      "input": "n-Butane or Benzene",
+      "process": "Maleic anhydride is produced in the vapor phase by catalytic oxidation.",
+      "output": "Maleic Anhydride (MA) in solid or liquid form",
+      "use": "Resins, polyesters, agrochemicals, coatings, and additives"
+    },
+    "fertilizer": {
+      "title": "Fertilizer Plants (DAP, PAP, Sulfuric Acid)",
+      "p1": "Fertilizers produced via phosphoric acid, ammonia, and sulfur-based processes are essential inputs for agriculture. DAP and PAP plants together with Sulfuric Acid units enable high-efficiency granular fertilizers. Samsun Eti Bakır is a key reference in this area.",
+      "dap": "DAP (Diammonium Phosphate)",
+      "dap_input": "Phosphoric Acid + Ammonia",
+      "dap_process": "Acid and ammonia are neutralized in a reactor and granulated.",
+      "dap_output": "DAP Fertilizer (18% N, 46% P₂O₅)",
+      "pap": "PAP (Polyammonium Phosphate / Triple Superphosphate)",
+      "pap_input": "Phosphoric acid, sulfuric acid, and ammonia derivatives",
+      "pap_output": "High-phosphate fertilizers",
+      "h2so4": "Sulfuric Acid Unit",
+      "h2so4_input": "Elemental Sulfur (S) or Pyrite",
+      "h2so4_process": "Sulfur is burned; SO₂ → SO₃ over catalyst; H₂SO₄ is produced in the absorption tower.",
+      "h2so4_output": "98% Sulfuric Acid",
+      "h2so4_use": "Phosphoric acid and fertilizer production, refinery operations"
+    },
+    "hydrotreater": {
+      "title": "Hydrotreater Units",
+      "p1": "Refinery hydrotreaters remove sulfur and other impurities from naphtha, diesel, and heavy fractions through hydrogen processing, enabling fuels that comply with environmental standards.",
+      "input": "Refinery naphtha, diesel, or heavy fractions",
+      "process": "Under high pressure hydrogen, sulfur, nitrogen, and oxygen compounds are removed over a catalyst.",
+      "output": "Low-sulfur clean fuels (Euro V / Euro VI grade)"
+    },
+    "lube": {
+      "title": "Lube Oil Plants",
+      "p1": "In lube oil plants, base oils from the refinery are blended with specialty additives to produce engine, industrial, and hydraulic oils. The process demands stringent quality control and formulation know-how. United Refinery in Iraq is a notable execution reference.",
+      "input": "Vis-broken heavy mineral oils",
+      "process": "Refinery base oils are blended with additives; hydroprocessing or solvent refining may be applied as needed.",
+      "output": "Engine oils, industrial oils, greases"
+    },
+    "solvent": {
+      "title": "Solvent Production Plants",
+      "p1": "Solvents derived from naphtha and its fractions are critical feedstocks for paint, ink, and chemical industries. As part of refinery–petchem integration, these processes require high purity and stability.",
+      "input": "Naphtha, propane, butane and similar petrochemical derivatives",
+      "process": "Refined via fractionation, hydrogenation, or extraction.",
+      "output": "White Spirit, Hexane, Toluene, Xylene, etc.",
+      "use": "Paints, inks, adhesives, chemical industry"
+    },
+    "methanol": {
+      "title": "Methanol Plant",
+      "p1": "Natural gas is converted to synthesis gas via reforming and then to methanol by catalytic reactions—a critical production line for energy and chemicals. Methanol is a fuel additive and a primary input for many processes.",
+      "input": "Natural gas (CH₄) or coal, water (as steam), oxygen (for partial oxidation)",
+      "output": "Methanol (CH₃OH) — by-products: CO₂, water, traces of higher hydrocarbons"
+    },
+    "acn": {
+      "title": "Acrylonitrile Plant",
+      "p1": "Acrylonitrile is produced by catalytic ammoxidation of propylene, ammonia, and oxygen. It is a key feedstock for acrylic fiber, ABS plastics, and rubber.",
+      "input": "Propylene + Ammonia + Oxygen",
+      "process": "Acrylonitrile is produced by catalytic ammoxidation.",
+      "output": "Acrylonitrile (AN) with Hydrogen Cyanide (HCN) as a by-product",
+      "use": "Acrylic fiber, ABS plastics, rubber"
+    },
+    "refinery": {
+      "title": "Key Refinery Processes",
+      "p1": "Core refinery processes form a critical chain from crude fractionation to the production of high-value fuels and chemical products.",
+      "items": {
+        "atm_vac": {
+          "title": "Atmospheric & Vacuum Distillation",
+          "desc": "First crude separation; yields core cuts like gasoline, diesel, and fuel oil."
+        },
+        "fcc": {
+          "title": "Catalytic Cracking (FCC)",
+          "desc": "Converts heavy fractions into lighter, more valuable products over a catalyst."
+        },
+        "reforming": {
+          "title": "Reforming",
+          "desc": "Raises octane by converting naphtha to aromatics."
+        },
+        "isomer": {
+          "title": "Isomerization",
+          "desc": "Converts light paraffins into higher-value isomers."
+        },
+        "hydrocrack": {
+          "title": "Hydrocracking",
+          "desc": "Upgrades heavy streams with hydrogen into clean fuels like jet and diesel."
+        }
+      }
+    }
+  },
+
+  "footer": {
+  "usefulLinks": "Useful Links",
+  "pitch": "Maximize your operational efficiency with our comprehensive industrial service. Our team of experts offers top-tier maintenance, timely repairs, and tailored solutions to meet your unique needs. We focus on minimizing downtime and enhancing the performance of your machinery, ensuring seamless and productive operations. Trust us to extend the lifespan of your equipment and keep your business running smoothly and reliably, every day.",
+  "goTop": "Go Top",
+  "marquee1": "Through Ingenuity",
+  "marquee2": "Innovation",
+  "rights": "All Rights Reserved.",
+  "lead_top": "Go Up",
+  "lead_text": "Maximize your operational efficiency with our comprehensive industrial service. Our team of experts offers top-tier maintenance, timely repairs, and tailored solutions to meet your unique needs. We focus on minimizing downtime and enhancing the performance of your machinery, ensuring seamless and productive operations. Trust us to extend the lifespan of your equipment and keep your business running smoothly and reliably, every day.",
+  "ethics_data_title": "Ethics & Compliance, Personal Data Protection",
+  "presidents_message": "President’s Message",
+  "ethics_policy": "Ethics Policy",
+  "human_rights_policy": "Human Rights Policy",
+
+  "ethics_compliance_title": "Ethics & Compliance",
+  "hse_policy": "HSE Policy",
+  "quality_policy": "Quality Policy",
+  "quality_mgmt": "Quality Management Approach"
+}
+
+}
+
+
+

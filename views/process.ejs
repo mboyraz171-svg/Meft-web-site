@@ -1,0 +1,325 @@
+<%- include('partials/_header') %>
+
+<body class="fd-about-1">
+  <!-- header-start -->
+  <%- include('partials/_menu') %>
+  <!-- header-end -->
+
+  <div class="fx-hero-1-area p-relative fix">
+    <div class="fx-hero-1-slider">
+      <div class="swiper-container fx-hero-1-active fix">
+        <div class="swiper-wrapper">
+          <!-- slide 1 -->
+          <div class="swiper-slide">
+            <div class="fx-hero-1-slider-item">
+              <div class="fx-hero-1-slider-item-img img-cover fix">
+                <img src="/assets/img/foto/haydarpasa/DFSAF.jpeg" alt="" />
+              </div>
+              <div class="container fx-container-1">
+                <div class="fx-hero-1-slider-item-content">
+                  <h1
+                    class="fx-hero-1-slider-item-title fx-heading-1 text-uppercase"
+                    data-txaa-split-text-1
+                  >
+                    <%= __('hero.about-title') %>
+                  </h1>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 2 -->
+          <div class="swiper-slide">
+            <div class="fx-hero-1-slider-item">
+              <div class="fx-hero-1-slider-item-img img-cover fix">
+                <img src="/assets/img/foto/policy.png" alt="">
+              </div>
+              <div class="container fx-container-1">
+                <div class="fx-hero-1-slider-item-content">
+                  <h6 class="fx-hero-1-slider-item-number fx-heading-1">
+                    <span>02</span><span>/</span><span>03</span>
+                  </h6>
+                  <h1
+                    class="fx-hero-1-slider-item-title fx-heading-1 text-uppercase"
+                    data-txaa-split-text-1
+                  >
+                    <%= __('hero.about-title') %>
+                  </h1>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- slide 3 -->
+          <div class="swiper-slide">
+            <div class="fx-hero-1-slider-item">
+              <div class="fx-hero-1-slider-item-img img-cover fix">
+                <img src="/assets/img/foto/piping/foto2.jpg" alt="" />
+              </div>
+              <div class="container fx-container-1">
+                <div class="fx-hero-1-slider-item-content">
+                  <h6 class="fx-hero-1-slider-item-number fx-heading-1">
+                    <span>03</span><span>/</span><span>03</span>
+                  </h6>
+                  <h1
+                    class="fx-hero-1-slider-item-title fx-heading-1 text-uppercase"
+                    data-txaa-split-text-1
+                  >
+                    <%= __('hero.about-title') %>
+                  </h1>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /.swiper-wrapper -->
+      </div>
+    </div>
+  </div>
+
+  <div class="fx-gap-12"></div>
+
+ <!-- faqs-start -->
+<div class="fx-faqs-1-area pt-120 pb-120">
+  <div class="container">
+    <div class="fx-faqs-1-wrap">
+      <!-- section-title -->
+      <div class="fx-faqs-1-scn-title mb-50 text-center">
+        <h2 class="fx-scn-title-1 txaa-split-text-3 txaa-split-text-3-ani">
+          <%= __('process.title_line1') %> <br />
+          <%= __('process.title_line2') %>
+        </h2>
+      </div>
+
+      <p><%= __('process.intro.p1') %></p>
+      <p><%= __('process.intro.p2') %></p>
+      <p><%= __('process.intro.p3') %></p>
+
+      <div class="fx-accordion" id="accordionExample_31">
+        <!-- MAN -->
+        <div class="fx-accordion-item">
+          <div class="item-header" id="heading1">
+            <button class="item-title fx-heading-1 fx-font-500" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapse1"
+                    aria-expanded="false" aria-controls="collapse1">
+              <span class="icon"><i class="fa-regular fa-arrow-right-long"></i></span>
+              <%= __('process.man.title') %>
+            </button>
+          </div>
+          <div id="collapse1" class="accordion-collapse collapse show"
+               aria-labelledby="heading1" data-bs-parent="#accordionExample_31">
+            <div class="item-body">
+              <p class="fx-para-1"><%= __('process.man.p1') %></p>
+              <p class="fx-para-1"><%= __('process.man.p2') %></p>
+              <div class="fx-projects-details-content">
+                <ul>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.man.input') %></li>
+                  <li><strong><%= __('process.common.process') %>:</strong> <%= __('process.man.process') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.man.output') %></li>
+                  <li><strong><%= __('process.common.use') %>:</strong> <%= __('process.man.use') %></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fertilizer (DAP, PAP, H2SO4) -->
+        <div class="fx-accordion-item">
+          <div class="item-header" id="heading3">
+            <button class="item-title fx-heading-1 fx-font-500 collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapse3"
+                    aria-expanded="false" aria-controls="collapse3">
+              <span class="icon"><i class="fa-regular fa-arrow-right-long"></i></span>
+              <%= __('process.fertilizer.title') %>
+            </button>
+          </div>
+          <div id="collapse3" class="accordion-collapse collapse"
+               aria-labelledby="heading3" data-bs-parent="#accordionExample_31">
+            <div class="item-body">
+              <p class="fx-para-1"><%= __('process.fertilizer.p1') %></p>
+              <div class="fx-projects-details-content">
+                <ul>
+                  <p><%= __('process.fertilizer.dap') %></p>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.fertilizer.dap_input') %></li>
+                  <li><strong><%= __('process.common.process') %>:</strong> <%= __('process.fertilizer.dap_process') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.fertilizer.dap_output') %></li>
+
+                  <p><%= __('process.fertilizer.pap') %></p>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.fertilizer.pap_input') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.fertilizer.pap_output') %></li>
+
+                  <p><%= __('process.fertilizer.h2so4') %></p>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.fertilizer.h2so4_input') %></li>
+                  <li><strong><%= __('process.common.process') %>:</strong> <%= __('process.fertilizer.h2so4_process') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.fertilizer.h2so4_output') %></li>
+                  <li><strong><%= __('process.common.use') %>:</strong> <%= __('process.fertilizer.h2so4_use') %></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hydrotreater -->
+        <div class="fx-accordion-item">
+          <div class="item-header" id="heading4">
+            <button class="item-title fx-heading-1 fx-font-500 collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapse4"
+                    aria-expanded="false" aria-controls="collapse4">
+              <span class="icon"><i class="fa-regular fa-arrow-right-long"></i></span>
+              <%= __('process.hydrotreater.title') %>
+            </button>
+          </div>
+          <div id="collapse4" class="accordion-collapse collapse"
+               aria-labelledby="heading4" data-bs-parent="#accordionExample_31">
+            <div class="item-body">
+              <p class="fx-para-1"><%= __('process.hydrotreater.p1') %></p>
+              <div class="fx-projects-details-content">
+                <ul>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.hydrotreater.input') %></li>
+                  <li><strong><%= __('process.common.process') %>:</strong> <%= __('process.hydrotreater.process') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.hydrotreater.output') %></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lube Oil -->
+        <div class="fx-accordion-item">
+          <div class="item-header" id="heading5">
+            <button class="item-title fx-heading-1 fx-font-500 collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapse5"
+                    aria-expanded="false" aria-controls="collapse5">
+              <span class="icon"><i class="fa-regular fa-arrow-right-long"></i></span>
+              <%= __('process.lube.title') %>
+            </button>
+          </div>
+          <div id="collapse5" class="accordion-collapse collapse"
+               aria-labelledby="heading5" data-bs-parent="#accordionExample_31">
+            <div class="item-body">
+              <p class="fx-para-1"><%= __('process.lube.p1') %></p>
+              <div class="fx-projects-details-content">
+                <ul>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.lube.input') %></li>
+                  <li><strong><%= __('process.common.process') %>:</strong> <%= __('process.lube.process') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.lube.output') %></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Solvents -->
+        <div class="fx-accordion-item">
+          <div class="item-header" id="heading6">
+            <button class="item-title fx-heading-1 fx-font-500 collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapse6"
+                    aria-expanded="false" aria-controls="collapse6">
+              <span class="icon"><i class="fa-regular fa-arrow-right-long"></i></span>
+              <%= __('process.solvent.title') %>
+            </button>
+          </div>
+          <div id="collapse6" class="accordion-collapse collapse"
+               aria-labelledby="heading6" data-bs-parent="#accordionExample_31">
+            <div class="item-body">
+              <p class="fx-para-1"><%= __('process.solvent.p1') %></p>
+              <div class="fx-projects-details-content">
+                <ul>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.solvent.input') %></li>
+                  <li><strong><%= __('process.common.process') %>:</strong> <%= __('process.solvent.process') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.solvent.output') %></li>
+                  <li><strong><%= __('process.common.use') %>:</strong> <%= __('process.solvent.use') %></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Methanol -->
+        <div class="fx-accordion-item">
+          <div class="item-header" id="heading7">
+            <button class="item-title fx-heading-1 fx-font-500 collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapse7"
+                    aria-expanded="false" aria-controls="collapse7">
+              <span class="icon"><i class="fa-regular fa-arrow-right-long"></i></span>
+              <%= __('process.methanol.title') %>
+            </button>
+          </div>
+          <div id="collapse7" class="accordion-collapse collapse"
+               aria-labelledby="heading7" data-bs-parent="#accordionExample_31">
+            <div class="item-body">
+              <p class="fx-para-1"><%= __('process.methanol.p1') %></p>
+              <div class="fx-projects-details-content">
+                <ul>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.methanol.input') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.methanol.output') %></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Acrylonitrile -->
+        <div class="fx-accordion-item">
+          <div class="item-header" id="heading8">
+            <button class="item-title fx-heading-1 fx-font-500 collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapse8"
+                    aria-expanded="false" aria-controls="collapse8">
+              <span class="icon"><i class="fa-regular fa-arrow-right-long"></i></span>
+              <%= __('process.acn.title') %>
+            </button>
+          </div>
+          <div id="collapse8" class="accordion-collapse collapse"
+               aria-labelledby="heading8" data-bs-parent="#accordionExample_31">
+            <div class="item-body">
+              <p class="fx-para-1"><%= __('process.acn.p1') %></p>
+              <div class="fx-projects-details-content">
+                <ul>
+                  <li><strong><%= __('process.common.input') %>:</strong> <%= __('process.acn.input') %></li>
+                  <li><strong><%= __('process.common.process') %>:</strong> <%= __('process.acn.process') %></li>
+                  <li><strong><%= __('process.common.output') %>:</strong> <%= __('process.acn.output') %></li>
+                  <li><strong><%= __('process.common.use') %>:</strong> <%= __('process.acn.use') %></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Refinery key processes -->
+        <div class="fx-accordion-item">
+          <div class="item-header" id="heading9">
+            <button class="item-title fx-heading-1 fx-font-500 collapsed" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#collapse9"
+                    aria-expanded="false" aria-controls="collapse9">
+              <span class="icon"><i class="fa-regular fa-arrow-right-long"></i></span>
+              <%= __('process.refinery.title') %>
+            </button>
+          </div>
+          <div id="collapse9" class="accordion-collapse collapse"
+               aria-labelledby="heading9" data-bs-parent="#accordionExample_31">
+            <div class="item-body">
+              <p class="fx-para-1"><%= __('process.refinery.p1') %></p>
+              <div class="fx-projects-details-content">
+                <ul>
+                  <li><strong><%= __('process.refinery.items.atm_vac.title') %>:</strong> <%= __('process.refinery.items.atm_vac.desc') %></li>
+                  <li><strong><%= __('process.refinery.items.fcc.title') %>:</strong> <%= __('process.refinery.items.fcc.desc') %></li>
+                  <li><strong><%= __('process.refinery.items.reforming.title') %>:</strong> <%= __('process.refinery.items.reforming.desc') %></li>
+                  <li><strong><%= __('process.refinery.items.isomer.title') %>:</strong> <%= __('process.refinery.items.isomer.desc') %></li>
+                  <li><strong><%= __('process.refinery.items.hydrocrack.title') %>:</strong> <%= __('process.refinery.items.hydrocrack.desc') %></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.fx-accordion -->
+    </div>
+  </div>
+</div>
+<!-- faqs-end -->
+
+
+  <div class="fx-gap-12"></div>
+
+  <%- include('partials/_footer') %>
+</body>
